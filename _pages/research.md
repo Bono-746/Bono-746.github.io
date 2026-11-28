@@ -1,3 +1,4 @@
+
 ---
 title: "Research"
 permalink: /research/
@@ -7,6 +8,55 @@ author_profile: true
 <style>
 .page__content p:not([align="center"]) {
   text-align: justify;
+}
+
+.research-figure {
+  text-align: center;
+  margin: 25px auto 35px;
+}
+
+.research-figure img {
+  display: block;
+  width: 100%;
+  max-width: 950px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 8px;
+  cursor: zoom-in;
+}
+
+.research-figure figcaption {
+  font-size: 0.85em;
+  color: #666;
+  font-style: italic;
+  text-align: center;
+  margin-top: 12px;
+  line-height: 1.5;
+}
+
+.research-divider {
+  margin: 55px 0 35px;
+  border: 0;
+  border-top: 2px solid #e5e7eb;
+}
+
+.research-step {
+  margin-top: 35px;
+  padding-bottom: 10px;
+}
+
+.research-step h3 {
+  color: #244b75;
+}
+
+@media (max-width: 768px) {
+  .research-figure {
+    margin: 20px auto;
+  }
+
+  .research-figure img {
+    width: 100%;
+  }
 }
 </style>
 
@@ -31,21 +81,31 @@ The study was conducted in Dioila, located within the cotton-growing region of M
 
 ### Study Area Map
 
-<p align="center">
-  <img src="{{ '/images/study_Area_Map.jpg' | relative_url }}" alt="Study area of the research in Dioila, Mali" width="85%">
-</p>
-
-<p align="center"><em>Study area and reference data distribution in Dioila, Mali.</em></p>
+<figure class="research-figure">
+  <a href="{{ '/images/study_Area_Map.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer">
+    <img src="{{ '/images/study_Area_Map.jpg' | relative_url }}"
+         alt="Study area of the research in Dioila, Mali"
+         loading="lazy">
+  </a>
+  <figcaption>
+    Study area and reference data distribution in Dioila, Mali.
+  </figcaption>
+</figure>
 
 ## Research Workflow
 
 The research workflow included reference-data preparation, Sentinel-1 and Sentinel-2 preprocessing, feature extraction, temporal dataset construction, machine-learning classification, accuracy assessment, and analysis of feature importance.
 
-<p align="center">
-  <img src="{{ '/images/workflow.jpg' | relative_url }}" alt="Research workflow for crop type mapping" width="90%">
-</p>
-
-<p align="center"><em>Overall research workflow for multi-temporal and multi-sensor crop type classification.</em></p>
+<figure class="research-figure">
+  <a href="{{ '/images/workflow.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer">
+    <img src="{{ '/images/workflow.jpg' | relative_url }}"
+         alt="Research workflow for crop type mapping"
+         loading="lazy">
+  </a>
+  <figcaption>
+    Overall research workflow for multi-temporal and multi-sensor crop type classification.
+  </figcaption>
+</figure>
 
 ## Satellite Data and Methods
 
@@ -63,7 +123,7 @@ Sentinel-1 and Sentinel-2 observations were combined to investigate whether comp
 
 ### Machine Learning
 
-Random Forest (RF) classifier was applied to distinguish crop and non-crop land-cover classes using the multi-temporal satellite features. Classification performance was evaluated using independent reference data and standard accuracy metrics.
+A Random Forest (RF) classifier was applied to distinguish crop and non-crop land-cover classes using the multi-temporal satellite features. Classification performance was evaluated using independent reference data and standard accuracy metrics.
 
 ## Key Findings
 
@@ -77,31 +137,43 @@ Cross-temporal sensor fusion further demonstrated that earlier optical observati
 
 ### Crop Classification Map
 
-<p align="center">
-  <img src="{{ '/images/Crop_Classification_Map.jpg' | relative_url }}" alt="Crop classification map" width="90%">
-</p>
-
-<p align="center"><em>Crop type classification map derived from satellite observations and machine-learning classification.</em></p>
+<figure class="research-figure">
+  <a href="{{ '/images/Crop_Classification_Map.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer">
+    <img src="{{ '/images/Crop_Classification_Map.jpg' | relative_url }}"
+         alt="Crop classification map"
+         loading="lazy">
+  </a>
+  <figcaption>
+    Crop type classification map derived from satellite observations and machine-learning classification.
+  </figcaption>
+</figure>
 
 ### Feature Importance
 
 The feature-importance analysis was used to identify the satellite-derived predictors that contributed most to crop type discrimination and to examine the relative contribution of spectral, textural, temporal, and SAR features.
 
-<p align="center">
-  <img src="{{ '/images/Feature_Importance_Graph_1.png' | relative_url }}" alt="Feature importance analysis" width="85%">
-</p>
+<figure class="research-figure">
+  <a href="{{ '/images/Feature_Importance_Graph_1.png' | relative_url }}" target="_blank" rel="noopener noreferrer">
+    <img src="{{ '/images/Feature_Importance_Graph_1.png' | relative_url }}"
+         alt="Feature importance analysis, graph one"
+         loading="lazy">
+  </a>
+</figure>
 
-<p align="center">
-  <img src="{{ '/images/Feature_Importance_Graph_2.png' | relative_url }}" alt="Feature importance analysis" width="85%">
-</p>
+<figure class="research-figure">
+  <a href="{{ '/images/Feature_Importance_Graph_2.png' | relative_url }}" target="_blank" rel="noopener noreferrer">
+    <img src="{{ '/images/Feature_Importance_Graph_2.png' | relative_url }}"
+         alt="Feature importance analysis, graph two"
+         loading="lazy">
+  </a>
+  <figcaption>
+    Feature importance of the highest-performing fused Sentinel-1 and Sentinel-2 classification at the harvesting stage.
+  </figcaption>
+</figure>
 
-<p align="center">
-  <em>Feature importance of the highest-performing fused Sentinel-1 and Sentinel-2 classification at the harvesting stage.</em>
-</p>
-
+<hr class="research-divider">
 
 ## Research Internship
-<hr style="margin: 50px 0; border: 0; border-top: 2px solid #e5e7eb;">
 
 ### VITO – Flemish Institute for Technological Research, Belgium
 
@@ -111,50 +183,66 @@ The feature-importance analysis was used to identify the satellite-derived predi
 
 During my internship at VITO Remote Sensing, I evaluated the consistency of crop emergence and harvest-date information in European High Resolution Layer (HRL) Cropland products. My work combined statistical analysis, spatial mapping, and satellite-based NDVI validation.
 
+<div class="research-step">
+
 ### 01 | Statistical Analysis
 
 I evaluated wheat harvest-date distributions using statistical and agronomic thresholds to identify potentially unrealistic observations.
 
-<p align="center">
-  <img src="{{ '/images/statistical_analysis.png' | relative_url }}"
-       alt="Statistical analysis of wheat harvest dates"
-       width="95%">
-</p>
+<figure class="research-figure">
+  <a href="{{ '/images/statistical_analysis.png' | relative_url }}" target="_blank" rel="noopener noreferrer">
+    <img src="{{ '/images/statistical_analysis.png' | relative_url }}"
+         alt="Statistical analysis of wheat harvest dates in Belgium and Sweden"
+         loading="lazy">
+  </a>
+  <figcaption>
+    Statistical and agronomic evaluation of wheat harvest-date distributions in Belgium and Sweden (2018).
+  </figcaption>
+</figure>
 
-<p align="center">
-  <em>Statistical and agronomic evaluation of wheat harvest-date distributions in Belgium and Sweden (2018).</em>
-</p>
+</div>
+
+<div class="research-step">
 
 ### 02 | Spatial Distribution
 
 Spatial analysis was used to investigate the geographic distribution of detected wheat harvest-date outliers, including their concentration near agricultural field boundaries.
 
-<p align="center">
-  <img src="{{ '/images/spatial_distribution.png' | relative_url }}"
-       alt="Spatial distribution of wheat harvest outliers"
-       width="95%">
-</p>
+<figure class="research-figure">
+  <a href="{{ '/images/spatial_distribution.png' | relative_url }}" target="_blank" rel="noopener noreferrer">
+    <img src="{{ '/images/spatial_distribution.png' | relative_url }}"
+         alt="Spatial distribution of wheat harvest outliers in Belgium and Sweden"
+         loading="lazy">
+  </a>
+  <figcaption>
+    Spatial distribution of upper and lower wheat harvest-date outliers in Belgium and Sweden (2018).
+  </figcaption>
+</figure>
 
-<p align="center">
-  <em>Spatial distribution of upper and lower wheat harvest-date outliers in Belgium and Sweden (2018).</em>
-</p>
+</div>
+
+<div class="research-step">
 
 ### 03 | NDVI-Based Validation
 
 Satellite-derived NDVI time series were used to assess whether selected harvest-date outliers corresponded to observed vegetation decline.
 
-<p align="center">
-  <img src="{{ '/images/NDVI.png' | relative_url }}"
-       alt="NDVI validation of wheat harvest dates"
-       width="95%">
-</p>
+<figure class="research-figure">
+  <a href="{{ '/images/NDVI.png' | relative_url }}" target="_blank" rel="noopener noreferrer">
+    <img src="{{ '/images/NDVI.png' | relative_url }}"
+         alt="NDVI validation of wheat harvest dates in Belgium"
+         loading="lazy">
+  </a>
+  <figcaption>
+    NDVI-based assessment of upper and lower wheat harvest-date outliers in Belgium (2019).
+  </figcaption>
+</figure>
 
-<p align="center">
-  <em>NDVI-based assessment of upper and lower wheat harvest-date outliers in Belgium (2019).</em>
-</p>
+</div>
 
 **Key finding:** Statistical outliers do not necessarily represent incorrect crop phenology observations. Combining agronomic knowledge, spatial analysis, and NDVI time series provides a more reliable basis for evaluating crop seasonality products.
 
+<hr class="research-divider">
 
 ## Future Research Interests
 
