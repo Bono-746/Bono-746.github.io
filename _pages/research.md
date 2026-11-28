@@ -101,6 +101,7 @@ The feature-importance analysis was used to identify the satellite-derived predi
 
 
 ## Research Internship
+<hr style="margin: 50px 0; border: 0; border-top: 2px solid #e5e7eb;">
 
 ### VITO – Flemish Institute for Technological Research, Belgium
 
