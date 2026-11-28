@@ -298,19 +298,28 @@ classes: wide
 
 /* =========================================
    INTERNSHIP METHODOLOGY FIGURE
+   LATEST SIZE CORRECTION
 ========================================= */
 
 .internship-methodology {
+  width: 100%;
+  max-width: 650px;
+  margin: 0 auto;
   padding: 16px;
   background: #ffffff;
+  box-sizing: border-box;
+  justify-self: center;
 }
 
 .internship-methodology img {
-  width: 100%;
+  display: block;
+  width: auto;
+  max-width: 100%;
   height: auto;
-  max-height: 850px;
+  max-height: 450px;
   object-fit: contain;
   margin: 0 auto;
+  cursor: zoom-in;
 }
 
 
@@ -619,6 +628,11 @@ classes: wide
 
   .internship-methodology {
     padding: 8px;
+    max-width: 100%;
+  }
+
+  .internship-methodology img {
+    max-height: 350px;
   }
 
   .lightbox-navigation {
@@ -1045,8 +1059,8 @@ time series.
 
 
 <!-- =========================================
-     CORRECTED INTERNSHIP METHODOLOGY
-     EXACT FILENAME: Internship_methodology.png
+     INTERNSHIP METHODOLOGY
+     SMALLER AND CENTERED FLOWCHART
 ========================================= -->
 
 <h4 class="output-heading">
@@ -1084,7 +1098,9 @@ Click the methodology flowchart to enlarge it.
 </p>
 
 
-<!-- INTERNSHIP RESEARCH OUTPUTS -->
+<!-- =========================================
+     INTERNSHIP RESEARCH OUTPUTS
+========================================= -->
 
 <h4 class="output-heading">
 Research Outputs
