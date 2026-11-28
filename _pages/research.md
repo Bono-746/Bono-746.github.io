@@ -1,307 +1,403 @@
+
 ---
-layout: single
 title: "Research"
 permalink: /research/
 author_profile: true
 ---
 
 <style>
-
-/* General text formatting */
-.page__content p:not([align="center"]) {
-  text-align: justify;
+/* GENERAL RESEARCH PAGE */
+.research-intro {
+  font-size: 1.05em;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 30px;
 }
 
-/* Research section divider */
-.research-divider {
-  margin: 55px 0 35px;
-  border: 0;
-  border-top: 2px solid #e5e7eb;
+.research-section {
+  margin: 35px 0 55px;
 }
 
-/* Two-column image layout */
+.research-heading {
+  margin-bottom: 8px;
+}
+
+.research-subtitle {
+  color: #666;
+  font-size: 0.95em;
+  line-height: 1.6;
+  margin: 12px 0 20px;
+}
+
+/* RESEARCH METHOD TAGS */
+.research-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0 28px;
+}
+
+.research-tag {
+  background: #eaf1f8;
+  color: #244b75;
+  border-radius: 20px;
+  padding: 6px 12px;
+  font-size: 0.78em;
+  font-weight: 500;
+}
+
+/* TWO-COLUMN IMAGE GALLERIES */
 .research-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 20px;
   align-items: start;
-  margin: 25px 0 35px;
+  margin: 20px 0 30px;
 }
 
-/* Individual research panels */
-.research-panel {
+.research-card {
   min-width: 0;
+  margin: 0;
 }
 
-.research-panel h3 {
-  font-size: 1.05em;
-  margin: 0 0 12px;
-  line-height: 1.4;
-}
-
-.research-panel p {
-  margin-bottom: 15px;
-}
-
-/* Figures */
-.research-figure {
-  margin: 15px 0 25px;
-  text-align: center;
-}
-
-.research-figure a {
+.research-card a {
   display: block;
+  line-height: 0;
 }
 
-.research-figure img {
+.research-card img {
   display: block;
   width: 100%;
-  max-width: 100%;
   height: auto;
-  margin: 0 auto;
-  border-radius: 6px;
-  cursor: zoom-in;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  transition: transform 0.2s ease;
 }
 
-.research-figure figcaption {
-  font-size: 0.82em;
+.research-card img:hover {
+  transform: scale(1.015);
+}
+
+.research-card figcaption {
+  font-size: 0.8em;
   color: #666;
-  font-style: italic;
   text-align: center;
-  line-height: 1.5;
+  line-height: 1.45;
   margin-top: 10px;
 }
 
-/* Full-width figure */
-.research-full {
-  margin: 30px 0 40px;
+/* FULL-WIDTH FIGURES */
+.research-wide {
+  margin: 25px 0 30px;
 }
 
-/* Responsive layout */
+.research-wide img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.research-wide figcaption {
+  font-size: 0.82em;
+  color: #666;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* FEATURE IMPORTANCE COLUMN */
+.research-stack {
+  display: grid;
+  gap: 12px;
+}
+
+/* RESEARCH RESULTS */
+.research-finding {
+  border-left: 3px solid #244b75;
+  padding: 8px 0 8px 15px;
+  margin: 22px 0;
+  font-size: 0.92em;
+  line-height: 1.6;
+}
+
+/* COLLAPSIBLE DETAILS */
+.research-details {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 13px 16px;
+  margin: 20px 0;
+  font-size: 0.9em;
+}
+
+.research-details summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: #244b75;
+}
+
+.research-details p {
+  margin: 12px 0 4px;
+}
+
+/* DIVIDERS */
+.research-divider {
+  border: 0;
+  border-top: 1px solid #ddd;
+  margin: 50px 0;
+}
+
+/* MOBILE */
 @media (max-width: 700px) {
   .research-grid {
     grid-template-columns: 1fr;
-    gap: 20px;
-  }
-
-  .research-figure img {
-    width: 100%;
+    gap: 22px;
   }
 }
-
 </style>
 
-
-## Master's Thesis
-
-### Crop Type Mapping Using Sentinel-1 and Sentinel-2 in the Smallholder Cropping System of the Cotton Belt in Mali
-
-My master's thesis focused on crop type mapping in the heterogeneous smallholder agricultural landscape of Dioila, Mali. The study investigated the potential of multi-temporal Sentinel-1 Synthetic Aperture Radar (SAR) and Sentinel-2 optical observations for distinguishing major crop types across different stages of the growing season.
-
-The research evaluated Sentinel-1 and Sentinel-2 individually and in combination to understand how sensor type and temporal information influence crop classification performance. Machine-learning-based classification was used together with spectral, vegetation, radar, and temporal features.
-
-
-## Research Objectives
-
-1. Assess the effectiveness of Sentinel-1 and Sentinel-2 observations for crop type classification in heterogeneous smallholder agricultural landscapes.
-2. Investigate how classification performance changes across different stages of the growing season.
-3. Evaluate whether combining SAR and optical observations improves crop discrimination.
-4. Identify important spectral, radar, temporal, and vegetation-related features for distinguishing crop types.
-
-
-## Study Area
-
-The study was conducted in Dioila, located within the cotton-growing region of Mali, West Africa. The region is characterized by heterogeneous smallholder agricultural systems with relatively small and diverse agricultural parcels.
-
-### Study Area Map
-
-<figure class="research-figure">
-<a href="{{ '/images/study_Area_Map.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer">
-<img src="{{ '/images/study_Area_Map.jpg' | relative_url }}" alt="Study area of the research in Dioila, Mali" loading="lazy">
-</a>
-<figcaption>
-Study area and reference data distribution in Dioila, Mali.
-</figcaption>
-</figure>
-
-
-## Research Workflow
-
-The research workflow included reference-data preparation, Sentinel-1 and Sentinel-2 preprocessing, feature extraction, temporal dataset construction, machine-learning classification, accuracy assessment, and analysis of feature importance.
-
-<figure class="research-figure">
-<a href="{{ '/images/workflow.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer">
-<img src="{{ '/images/workflow.jpg' | relative_url }}" alt="Research workflow for crop type mapping" loading="lazy">
-</a>
-<figcaption>
-Overall research workflow for multi-temporal and multi-sensor crop type classification.
-</figcaption>
-</figure>
-
-
-## Satellite Data and Methods
-
-### Sentinel-1
-
-Multi-temporal Sentinel-1 SAR observations were used to capture structural and moisture-related information throughout the cropping season. VV and VH backscatter information and derived radar features were incorporated into the classification experiments.
-
-### Sentinel-2
-
-Multi-temporal Sentinel-2 optical imagery provided spectral and vegetation information. Spectral bands and vegetation indices, including NDVI, NDRE, NDMI, and EVI, were used to characterize crop development.
-
-### Multi-Sensor Fusion
-
-Sentinel-1 and Sentinel-2 observations were combined to investigate whether complementary radar and optical information could improve crop classification, particularly when information from an individual sensor was limited.
-
-### Machine Learning
-
-A Random Forest (RF) classifier was applied to distinguish crop and non-crop land-cover classes using the multi-temporal satellite features. Classification performance was evaluated using independent reference data and standard accuracy metrics.
-
-
-## Key Findings
-
-Classification performance generally improved as additional observations from the growing season became available.
-
-Sentinel-2 optical observations provided stronger crop discrimination than Sentinel-1 SAR observations when used independently, while combining optical and radar information produced the strongest overall classification performance.
-
-The results also demonstrated the importance of temporal information, showing that observations acquired during later stages of crop development can provide valuable information for distinguishing crop types in heterogeneous smallholder farming systems.
-
-Cross-temporal sensor fusion further demonstrated that earlier optical observations can provide complementary information when concurrent Sentinel-2 imagery is unavailable.
-
-
-## Research Outputs
-
-<div class="research-grid">
-
-<section class="research-panel">
-<h3>Crop Classification Map</h3>
-
-<figure class="research-figure">
-<a href="{{ '/images/Crop_Classification_Map.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer">
-<img src="{{ '/images/Crop_Classification_Map.jpg' | relative_url }}" alt="Crop classification map" loading="lazy">
-</a>
-<figcaption>
-Crop type classification map derived from satellite observations and machine-learning classification.
-</figcaption>
-</figure>
-
-</section>
-
-<section class="research-panel">
-<h3>Feature Importance</h3>
-
-<figure class="research-figure">
-<a href="{{ '/images/Feature_Importance_Graph_1.png' | relative_url }}" target="_blank" rel="noopener noreferrer">
-<img src="{{ '/images/Feature_Importance_Graph_1.png' | relative_url }}" alt="Feature importance analysis, graph one" loading="lazy">
-</a>
-</figure>
-
-<figure class="research-figure">
-<a href="{{ '/images/Feature_Importance_Graph_2.png' | relative_url }}" target="_blank" rel="noopener noreferrer">
-<img src="{{ '/images/Feature_Importance_Graph_2.png' | relative_url }}" alt="Feature importance analysis, graph two" loading="lazy">
-</a>
-<figcaption>
-Feature importance of the highest-performing fused Sentinel-1 and Sentinel-2 classification at the harvesting stage.
-</figcaption>
-</figure>
-
-</section>
-
-</div>
-
+<p class="research-intro">
+My research combines Earth observation, remote sensing,
+GIS, and machine learning to investigate agricultural
+systems and environmental change.
+</p>
 
 <hr class="research-divider">
 
+<div class="research-section">
 
-## Research Internship
+<h2 class="research-heading">01 / Master's Thesis</h2>
 
-### VITO – Flemish Institute for Technological Research, Belgium
+<h3>Crop Type Mapping in Smallholder Agricultural Systems of Mali</h3>
 
-**Project:** Assessing Main-Season Crop Phenology in HRL Cropland Products
+<p class="research-subtitle">
+Exploring how Sentinel-1 radar and Sentinel-2 optical
+observations can improve crop type mapping across the
+growing season in Dioila, Mali.
+</p>
 
-**Research period:** 2025–2026
+<div class="research-tags">
+<span class="research-tag">Sentinel-1 SAR</span>
+<span class="research-tag">Sentinel-2</span>
+<span class="research-tag">Random Forest</span>
+<span class="research-tag">Multi-Sensor Fusion</span>
+<span class="research-tag">Crop Mapping</span>
+<span class="research-tag">Mali</span>
+</div>
 
-During my internship at VITO Remote Sensing, I evaluated the consistency of crop emergence and harvest-date information in European High Resolution Layer (HRL) Cropland products. My work combined statistical analysis, spatial mapping, and satellite-based NDVI validation.
-
+<h3>Study Area & Research Workflow</h3>
 
 <div class="research-grid">
 
-<section class="research-panel">
+<figure class="research-card">
+<a href="{{ '/images/study_Area_Map.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer">
+<img src="{{ '/images/study_Area_Map.jpg' | relative_url }}" alt="Study area map in Dioila, Mali" loading="lazy">
+</a>
+<figcaption>Study area and reference data distribution</figcaption>
+</figure>
 
-<h3>01 | Statistical Analysis</h3>
+<figure class="research-card">
+<a href="{{ '/images/workflow.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer">
+<img src="{{ '/images/workflow.jpg' | relative_url }}" alt="Multi-sensor crop classification workflow" loading="lazy">
+</a>
+<figcaption>Multi-temporal satellite classification workflow</figcaption>
+</figure>
 
-<p>
-I evaluated wheat harvest-date distributions using statistical and agronomic thresholds to identify potentially unrealistic observations.
-</p>
+</div>
 
-<figure class="research-figure">
-<a href="{{ '/images/statistical_analysis.png' | relative_url }}" target="_blank" rel="noopener noreferrer">
-<img src="{{ '/images/statistical_analysis.png' | relative_url }}" alt="Statistical analysis of wheat harvest dates in Belgium and Sweden" loading="lazy">
+<h3>Research Outputs</h3>
+
+<div class="research-grid">
+
+<figure class="research-card">
+<h4>Crop Classification Map</h4>
+<a href="{{ '/images/Crop_Classification_Map.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer">
+<img src="{{ '/images/Crop_Classification_Map.jpg' | relative_url }}" alt="Crop classification in Dioila" loading="lazy">
 </a>
 <figcaption>
-Statistical and agronomic evaluation of wheat harvest-date distributions in Belgium and Sweden (2018).
+Crop classification using Sentinel-1 and Sentinel-2
 </figcaption>
 </figure>
 
-</section>
+<div class="research-card">
+<h4>Feature Importance</h4>
 
-<section class="research-panel">
+<div class="research-stack">
 
-<h3>02 | Spatial Distribution</h3>
+<figure class="research-card">
+<a href="{{ '/images/Feature_Importance_Graph_1.png' | relative_url }}" target="_blank" rel="noopener noreferrer">
+<img src="{{ '/images/Feature_Importance_Graph_1.png' | relative_url }}" alt="Feature importance graph one" loading="lazy">
+</a>
+</figure>
+
+<figure class="research-card">
+<a href="{{ '/images/Feature_Importance_Graph_2.png' | relative_url }}" target="_blank" rel="noopener noreferrer">
+<img src="{{ '/images/Feature_Importance_Graph_2.png' | relative_url }}" alt="Feature importance graph two" loading="lazy">
+</a>
+</figure>
+
+</div>
+
+<p style="font-size:0.8em;color:#666;text-align:center;">
+Satellite-derived predictors contributing to crop discrimination
+</p>
+</div>
+
+</div>
+
+<div class="research-finding">
+<strong>Key finding:</strong> Combining Sentinel-1 and
+Sentinel-2 observations produced the strongest overall
+classification performance, with temporal information
+improving crop discrimination.
+</div>
+
+<details class="research-details">
+<summary>Explore research methods and additional findings</summary>
 
 <p>
-Spatial analysis was used to investigate the geographic distribution of detected wheat harvest-date outliers, including their concentration near agricultural field boundaries.
+The study evaluated Sentinel-1 and Sentinel-2 observations
+individually and in combination across different stages
+of the growing season. A Random Forest classifier was
+applied using spectral, vegetation, radar, and temporal
+features.
 </p>
 
-<figure class="research-figure">
+<p>
+Sentinel-2 performed better than Sentinel-1 when used
+individually, while multi-sensor fusion improved overall
+crop discrimination. Later-season observations provided
+valuable information for distinguishing crop types.
+</p>
+
+<p>
+Cross-temporal fusion also demonstrated how earlier
+optical observations can provide complementary information
+when concurrent optical data are unavailable.
+</p>
+
+</details>
+
+</div>
+
+<hr class="research-divider">
+
+<div class="research-section">
+
+<h2 class="research-heading">02 / Research Internship</h2>
+
+<h3>VITO Remote Sensing | Belgium</h3>
+
+<p class="research-subtitle">
+Assessing Main-Season Crop Phenology in European
+HRL Cropland Products (2025–2026).
+</p>
+
+<div class="research-tags">
+<span class="research-tag">Copernicus HRL</span>
+<span class="research-tag">Crop Phenology</span>
+<span class="research-tag">Python</span>
+<span class="research-tag">QGIS</span>
+<span class="research-tag">NDVI</span>
+<span class="research-tag">Validation</span>
+</div>
+
+<h3>From Outlier Detection to Satellite Validation</h3>
+
+<p style="font-size:0.9em;color:#666;">
+Statistical detection → Spatial patterns → NDVI validation
+</p>
+
+<div class="research-grid">
+
+<figure class="research-card">
+<h4>01 | Statistical Analysis</h4>
+
+<a href="{{ '/images/statistical_analysis.png' | relative_url }}" target="_blank" rel="noopener noreferrer">
+<img src="{{ '/images/statistical_analysis.png' | relative_url }}" alt="Wheat harvest-date statistical analysis" loading="lazy">
+</a>
+
+<figcaption>
+Statistical and agronomic wheat harvest-date
+distributions in Belgium and Sweden (2018)
+</figcaption>
+</figure>
+
+<figure class="research-card">
+<h4>02 | Spatial Distribution</h4>
+
 <a href="{{ '/images/spatial_distribution.png' | relative_url }}" target="_blank" rel="noopener noreferrer">
 <img src="{{ '/images/spatial_distribution.png' | relative_url }}" alt="Spatial distribution of wheat harvest outliers" loading="lazy">
 </a>
+
 <figcaption>
-Spatial distribution of upper and lower wheat harvest-date outliers in Belgium and Sweden (2018).
+Spatial patterns of upper and lower wheat
+harvest-date outliers (2018)
 </figcaption>
 </figure>
 
-</section>
-
 </div>
-
-
-<div class="research-full">
 
 <h3>03 | NDVI-Based Validation</h3>
 
+<figure class="research-wide">
+
+<a href="{{ '/images/NDVI.png' | relative_url }}" target="_blank" rel="noopener noreferrer">
+<img src="{{ '/images/NDVI.png' | relative_url }}" alt="NDVI-based wheat harvest-date validation" loading="lazy">
+</a>
+
+<figcaption>
+NDVI time-series assessment of wheat harvest-date
+outliers in Belgium (2019)
+</figcaption>
+
+</figure>
+
+<div class="research-finding">
+<strong>Key finding:</strong> Statistical outliers do
+not always represent agronomic anomalies. Spatial
+analysis and NDVI time series provide additional
+evidence for evaluating crop phenology products.
+</div>
+
+<details class="research-details">
+<summary>Explore internship methodology and findings</summary>
+
 <p>
-Satellite-derived NDVI time series were used to assess whether selected harvest-date outliers corresponded to observed vegetation decline.
+I evaluated crop emergence and harvest-date information
+in European HRL Cropland products using statistical
+outlier detection, agronomic thresholds, spatial analysis,
+and satellite-derived NDVI time series.
 </p>
 
-<figure class="research-figure">
-<a href="{{ '/images/NDVI.png' | relative_url }}" target="_blank" rel="noopener noreferrer">
-<img src="{{ '/images/NDVI.png' | relative_url }}" alt="NDVI validation of wheat harvest dates in Belgium" loading="lazy">
-</a>
-<figcaption>
-NDVI-based assessment of upper and lower wheat harvest-date outliers in Belgium (2019).
-</figcaption>
-</figure>
+<p>
+The analysis covered seven European countries for
+2018 and 2019, focusing on wheat, barley, maize,
+and potato where applicable.
+</p>
+
+<p>
+Spatial outliers frequently occurred in structured
+patterns, including near field boundaries.
+NDVI time series were used to assess whether selected
+harvest-date outliers aligned with vegetation decline.
+</p>
+
+</details>
 
 </div>
 
-**Key finding:** Statistical outliers do not necessarily represent incorrect crop phenology observations. Combining agronomic knowledge, spatial analysis, and NDVI time series provides a more reliable basis for evaluating crop seasonality products.
-
-
 <hr class="research-divider">
 
+<h2>Research Interests</h2>
 
-## Future Research Interests
-
-My future research interests include:
-
-- Agricultural Earth Observation
-- Crop Type Mapping and Crop Yield Estimation
-- Multi-Sensor Remote Sensing
-- Satellite Time-Series Analysis
-- GeoAI and Deep Learning
-- Environmental Modelling
-- Climate and Environmental Monitoring
-- Food Security
-- Climate-Resilient Agriculture
+<div class="research-tags">
+<span class="research-tag">Agricultural Earth Observation</span>
+<span class="research-tag">Crop Mapping & Yield Estimation</span>
+<span class="research-tag">Multi-Sensor Remote Sensing</span>
+<span class="research-tag">Satellite Time-Series Analysis</span>
+<span class="research-tag">GeoAI & Deep Learning</span>
+<span class="research-tag">Environmental Modelling</span>
+<span class="research-tag">Climate Monitoring</span>
+<span class="research-tag">Food Security</span>
+<span class="research-tag">Climate-Resilient Agriculture</span>
+</div>
