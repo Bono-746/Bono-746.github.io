@@ -298,7 +298,6 @@ classes: wide
 
 /* =========================================
    INTERNSHIP METHODOLOGY FIGURE
-   LATEST SIZE CORRECTION
 ========================================= */
 
 .internship-methodology {
@@ -320,6 +319,47 @@ classes: wide
   object-fit: contain;
   margin: 0 auto;
   cursor: zoom-in;
+}
+
+
+/* =========================================
+   EMI CONDUCTIVITY MAP
+========================================= */
+
+.emi-figure {
+  width: 100%;
+  max-width: 550px;
+  margin: 0 auto;
+  padding: 16px;
+  justify-self: center;
+  box-sizing: border-box;
+}
+
+.emi-figure img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 450px;
+  object-fit: contain;
+  margin: 0 auto;
+  cursor: zoom-in;
+}
+
+
+/* =========================================
+   INDIVIDUAL RESEARCH CONTRIBUTION
+========================================= */
+
+.contribution-note {
+  padding: 14px 16px;
+  background: #edf6f3;
+  color: #345b54;
+  border-left: 3px solid #287f78;
+  border-radius: 5px;
+  font-size: 0.85em;
+  line-height: 1.7;
+  margin: 18px 0;
 }
 
 
@@ -626,12 +666,14 @@ classes: wide
     height: 360px;
   }
 
-  .internship-methodology {
+  .internship-methodology,
+  .emi-figure {
     padding: 8px;
     max-width: 100%;
   }
 
-  .internship-methodology img {
+  .internship-methodology img,
+  .emi-figure img {
     max-height: 350px;
   }
 
@@ -661,7 +703,7 @@ My research focuses on understanding environmental processes and landscape dynam
 <div class="research-interests">
 
 <strong>Research interests:</strong>
-Earth Observation, Remote Sensing, GIS, Agricultural Monitoring, Vegetation Dynamics, Hydrology, Land Use and Land Cover Change, Climate Change, Disaster Risk, Environmental Modelling, Machine Learning.
+Earth Observation, Remote Sensing, GIS, Agricultural Monitoring, Vegetation Dynamics, Hydrology, Soil Spatial Variability, Environmental Geophysics, Land Use and Land Cover Change, Climate Change, Disaster Risk, Environmental Monitoring, Environmental Modelling, Machine Learning.
 
 </div>
 
@@ -676,8 +718,9 @@ Earth Observation, Remote Sensing, GIS, Agricultural Monitoring, Vegetation Dyna
 
 <p class="research-subtitle">
 Selected research projects spanning agricultural monitoring,
-Earth observation, environmental modelling and disaster risk.
-Explore research methodologies, scientific figures and spatial outputs.
+Earth observation, environmental modelling, soil characterization
+and disaster risk. Explore research methodologies,
+scientific figures and spatial outputs.
 </p>
 
 <div class="research-filters">
@@ -700,6 +743,11 @@ Agriculture
 <button type="button" class="research-filter"
 data-filter="hydrology" aria-pressed="false">
 Hydrology
+</button>
+
+<button type="button" class="research-filter"
+data-filter="soil" aria-pressed="false">
+Soil &amp; Geophysics
 </button>
 
 <button type="button" class="research-filter"
@@ -1058,10 +1106,7 @@ time series.
 </details>
 
 
-<!-- =========================================
-     INTERNSHIP METHODOLOGY
-     SMALLER AND CENTERED FLOWCHART
-========================================= -->
+<!-- INTERNSHIP METHODOLOGY -->
 
 <h4 class="output-heading">
 Internship Methodology
@@ -1098,9 +1143,7 @@ Click the methodology flowchart to enlarge it.
 </p>
 
 
-<!-- =========================================
-     INTERNSHIP RESEARCH OUTPUTS
-========================================= -->
+<!-- INTERNSHIP RESEARCH OUTPUTS -->
 
 <h4 class="output-heading">
 Research Outputs
@@ -1179,7 +1222,152 @@ Click any figure to explore the full-resolution research output.
 
 
 <!-- =========================================
-     PROJECT 4: FLOOD SUSCEPTIBILITY
+     PROJECT 4: EMI CONDUCTIVITY MAPPING
+========================================= -->
+
+<article class="research-card"
+id="emi-research"
+data-category="soil">
+
+<div class="research-card-header">
+
+<div class="research-icon">📡</div>
+
+<div class="research-category">
+Academic Course Project · Team-Based
+</div>
+
+<div class="research-location">
+Smart Technology for Environmental Modelling
+</div>
+
+<h3>Soil Electrical Conductivity Mapping Using EMI</h3>
+
+<p>
+Investigation of spatial variability in soil electrical
+conductivity using electromagnetic induction measurements
+and geostatistical interpolation.
+</p>
+
+<div class="research-tags">
+
+<span class="research-tag">Electromagnetic Induction</span>
+<span class="research-tag">Geostatistics</span>
+<span class="research-tag">Kriging</span>
+<span class="research-tag">GIS</span>
+<span class="research-tag">Soil Characterization</span>
+<span class="research-tag">Environmental Monitoring</span>
+
+</div>
+
+</div>
+
+<div class="research-card-body">
+
+<div class="contribution-note">
+
+<strong>My contribution:</strong>
+As a member of a team-based academic course project,
+I was specifically responsible for the EMI component,
+including conductivity analysis, kriging-based spatial
+interpolation and preparation of the conductivity map.
+
+</div>
+
+<details class="research-details">
+
+<summary>Explore research</summary>
+
+<div class="research-details-content">
+
+<p>
+This work was undertaken as part of the Smart Technology
+for Environmental Modelling course. My individual work
+focused on analysing electromagnetic induction (EMI)
+measurements to investigate spatial variability in
+soil electrical conductivity.
+</p>
+
+<h4>Methodology</h4>
+
+<ul>
+<li>Analysis of EMI conductivity measurements</li>
+<li>Geostatistical interpolation using kriging</li>
+<li>Generation of a continuous conductivity surface</li>
+<li>Spatial visualization and interpretation</li>
+</ul>
+
+<h4>Key Findings</h4>
+
+<p>
+The kriged EMI conductivity map demonstrates a clear
+north–south gradient, with higher conductivity values
+in the northern part of the study area and progressively
+lower values toward the south.
+</p>
+
+<p>
+The observed spatial pattern may reflect variations
+in soil texture, moisture content or salinity.
+Higher predicted conductivity may correspond to
+finer-textured or wetter soils, whereas lower conductivity
+may indicate coarser or drier soils.
+</p>
+
+<p>
+These interpretations remain hypotheses that would
+require additional soil measurements for confirmation.
+The smooth interpolated surface reflects the
+regional-scale variability captured by the kriging model.
+</p>
+
+</div>
+
+</details>
+
+<h4 class="output-heading">
+EMI Conductivity Map
+</h4>
+
+<div class="output-gallery">
+
+<figure class="output-figure output-wide emi-figure">
+
+<a href="/images/Conductivity_Map.png"
+class="research-image-link">
+
+<img
+src="/images/Conductivity_Map.png"
+alt="Soil conductivity map derived from EMI measurements using kriging interpolation"
+loading="lazy">
+
+</a>
+
+<figcaption>
+
+<span class="figure-number">Figure 10.</span>
+
+Spatial distribution of soil electrical conductivity
+derived from EMI measurements using kriging interpolation,
+prepared as my contribution to the team-based course project.
+
+</figcaption>
+
+</figure>
+
+</div>
+
+<p class="figure-hint">
+Click the conductivity map to enlarge it.
+</p>
+
+</div>
+
+</article>
+
+
+<!-- =========================================
+     PROJECT 5: FLOOD SUSCEPTIBILITY
 ========================================= -->
 
 <article class="research-card"
@@ -1247,7 +1435,7 @@ in riverine landscapes of Bangladesh.
 
 
 <!-- =========================================
-     PROJECT 5: DROUGHT RESEARCH
+     PROJECT 6: DROUGHT RESEARCH
 ========================================= -->
 
 <article class="research-card"
@@ -1315,7 +1503,7 @@ risks in the Lower Teesta Basin of Bangladesh.
 
 
 <!-- =========================================
-     PROJECT 6: YIELD MODELLING
+     PROJECT 7: YIELD MODELLING
 ========================================= -->
 
 <article class="research-card"
@@ -1397,8 +1585,9 @@ Research Approach
 </h2>
 
 <p class="research-subtitle">
-Integrating satellite observations, geospatial techniques
-and data-driven modelling to investigate environmental processes.
+Integrating satellite observations, field measurements,
+geospatial techniques and data-driven modelling to
+investigate environmental processes.
 </p>
 
 <div class="methodology-grid">
@@ -1586,7 +1775,8 @@ Research Tools and Technologies
 <p class="research-subtitle">
 
 Tools and computational approaches used for
-Earth observation, spatial analysis and environmental modelling.
+Earth observation, spatial analysis, field-based
+environmental monitoring and environmental modelling.
 
 </p>
 
@@ -1672,6 +1862,48 @@ Machine Learning
 
 <div class="tool-description">
 Classification and prediction
+</div>
+
+</div>
+
+<div class="research-tool">
+
+<div class="tool-icon">📡</div>
+
+<div class="tool-title">
+Electromagnetic Induction
+</div>
+
+<div class="tool-description">
+Soil electrical conductivity analysis
+</div>
+
+</div>
+
+<div class="research-tool">
+
+<div class="tool-icon">📊</div>
+
+<div class="tool-title">
+Geostatistics
+</div>
+
+<div class="tool-description">
+Kriging and spatial interpolation
+</div>
+
+</div>
+
+<div class="research-tool">
+
+<div class="tool-icon">🌱</div>
+
+<div class="tool-title">
+Environmental Monitoring
+</div>
+
+<div class="tool-description">
+Field and satellite-based assessment
 </div>
 
 </div>
