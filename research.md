@@ -30,11 +30,7 @@ classes: wide
     box-sizing: border-box;
   }
 
-  .page__inner-wrap {
-    width: 100% !important;
-    max-width: none !important;
-  }
-
+  .page__inner-wrap,
   .page__content {
     width: 100% !important;
     max-width: none !important;
@@ -418,7 +414,7 @@ classes: wide
 
 
 /* =========================================
-   RESEARCH APPROACH
+   GENERAL RESEARCH APPROACH
 ========================================= */
 
 .methodology-grid {
@@ -581,6 +577,7 @@ classes: wide
 .tool-description {
   font-size: 0.75em;
   color: #647779;
+  margin-top: 6px;
 }
 
 
@@ -1047,7 +1044,10 @@ time series.
 </details>
 
 
-<!-- INTERNSHIP METHODOLOGY FLOWCHART -->
+<!-- =========================================
+     CORRECTED INTERNSHIP METHODOLOGY
+     EXACT FILENAME: Internship_methodology.png
+========================================= -->
 
 <h4 class="output-heading">
 Internship Methodology
@@ -1057,11 +1057,11 @@ Internship Methodology
 
 <figure class="output-figure output-wide internship-methodology">
 
-<a href="/images/internship_methodology.png"
+<a href="/images/Internship_methodology.png"
 class="research-image-link">
 
 <img
-src="/images/internship_methodology.png"
+src="/images/Internship_methodology.png"
 alt="VITO internship research methodology flowchart"
 loading="lazy">
 
