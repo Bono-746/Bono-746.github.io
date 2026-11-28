@@ -3,11 +3,45 @@ layout: single
 title: "Research"
 permalink: /research/
 author_profile: true
+classes: wide
 ---
 
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 
 <style>
+
+/* =========================================
+   WIDE PAGE LAYOUT
+========================================= */
+
+@media screen and (min-width: 1024px) {
+
+  #main {
+    max-width: 1600px !important;
+    width: 95% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  .page {
+    width: calc(100% - 270px) !important;
+    max-width: none !important;
+    padding-right: 20px !important;
+    box-sizing: border-box;
+  }
+
+  .page__inner-wrap {
+    width: 100% !important;
+    max-width: none !important;
+  }
+
+  .page__content {
+    width: 100% !important;
+    max-width: none !important;
+  }
+
+}
+
 
 /* =========================================
    GENERAL RESEARCH PAGE
@@ -45,6 +79,7 @@ author_profile: true
   margin-bottom: 24px;
 }
 
+
 /* =========================================
    INTERACTIVE RESEARCH FILTERS
 ========================================= */
@@ -73,6 +108,7 @@ author_profile: true
   color: #ffffff;
   border-color: #287f78;
 }
+
 
 /* =========================================
    RESEARCH CARDS
@@ -143,6 +179,7 @@ author_profile: true
   line-height: 1.7;
 }
 
+
 /* =========================================
    RESEARCH METHOD TAGS
 ========================================= */
@@ -162,6 +199,7 @@ author_profile: true
   font-size: 0.69em;
   font-weight: 500;
 }
+
 
 /* =========================================
    EXPANDABLE RESEARCH DESCRIPTIONS
@@ -186,6 +224,7 @@ author_profile: true
   margin-top: 10px;
 }
 
+
 /* =========================================
    RESEARCH FIGURES AND OUTPUTS
 ========================================= */
@@ -198,8 +237,7 @@ author_profile: true
 
 .output-gallery {
   display: grid;
-  grid-template-columns:
-    repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 20px;
   margin: 18px 0 28px;
 }
@@ -207,10 +245,18 @@ author_profile: true
 .output-figure {
   margin: 0;
   min-width: 0;
-  padding: 10px;
+  padding: 12px;
   border: 1px solid #e1e8e8;
   border-radius: 9px;
   background: #ffffff;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.output-figure a {
+  display: block;
+  width: 100%;
 }
 
 .output-figure img {
@@ -228,11 +274,12 @@ author_profile: true
 }
 
 .output-figure figcaption {
-  font-size: 0.73em;
+  font-size: 0.78em;
   line-height: 1.5;
   text-align: center;
   color: #617173;
   margin-top: 12px;
+  padding: 5px;
 }
 
 .output-wide {
@@ -245,11 +292,12 @@ author_profile: true
 }
 
 .figure-hint {
-  font-size: 0.72em;
+  font-size: 0.75em;
   color: #718184;
   text-align: center;
   margin: 8px 0 18px;
 }
+
 
 /* =========================================
    FULL-SCREEN IMAGE VIEWER
@@ -260,7 +308,7 @@ author_profile: true
   position: fixed;
   inset: 0;
   z-index: 99999;
-  background: rgba(12, 20, 23, 0.94);
+  background: rgba(12, 20, 23, 0.96);
   padding: 50px 20px 30px;
   box-sizing: border-box;
   align-items: center;
@@ -274,7 +322,7 @@ author_profile: true
 
 .research-lightbox img {
   max-width: 92vw;
-  max-height: 80vh;
+  max-height: 75vh;
   width: auto;
   height: auto;
   object-fit: contain;
@@ -303,6 +351,7 @@ author_profile: true
 
 .lightbox-navigation {
   display: flex;
+  align-items: center;
   gap: 15px;
   margin-top: 15px;
 }
@@ -315,6 +364,12 @@ author_profile: true
   border-radius: 6px;
   cursor: pointer;
 }
+
+.lightbox-counter {
+  color: #ffffff;
+  font-size: 0.8em;
+}
+
 
 /* =========================================
    ONGOING RESEARCH
@@ -342,6 +397,7 @@ author_profile: true
   margin-top: 18px;
 }
 
+
 /* =========================================
    VITO ANALYSIS WORKFLOW
 ========================================= */
@@ -351,19 +407,19 @@ author_profile: true
   align-items: center;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 12px;
   margin: 20px 0;
 }
 
 .vito-step {
   flex: 1;
   min-width: 120px;
-  padding: 14px 8px;
+  padding: 18px 10px;
   text-align: center;
   background: #edf6f5;
   border: 1px solid #d5e7e4;
   border-radius: 7px;
-  font-size: 0.76em;
+  font-size: 0.8em;
   color: #346d65;
 }
 
@@ -372,6 +428,7 @@ author_profile: true
   font-weight: 600;
 }
 
+
 /* =========================================
    RESEARCH APPROACH
 ========================================= */
@@ -379,13 +436,13 @@ author_profile: true
 .methodology-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 12px;
+  gap: 15px;
 }
 
 .methodology-step {
   position: relative;
   text-align: center;
-  padding: 20px 12px;
+  padding: 22px 14px;
   background: #f1f7f6;
   color: #344e50;
   border: 1px solid #dde9e7;
@@ -405,16 +462,17 @@ author_profile: true
 }
 
 .step-title {
-  font-size: 0.82em;
+  font-size: 0.85em;
   font-weight: 700;
   margin-bottom: 8px;
 }
 
 .step-description {
-  font-size: 0.72em;
+  font-size: 0.75em;
   line-height: 1.6;
   color: #647779;
 }
+
 
 /* =========================================
    INTERACTIVE RESEARCH MAP
@@ -422,7 +480,7 @@ author_profile: true
 
 #research-map {
   width: 100%;
-  height: 440px;
+  height: 520px;
   border: 1px solid #d8e3e3;
   border-radius: 10px;
   background: #eaf1f3;
@@ -442,7 +500,7 @@ author_profile: true
   color: #356e67;
   padding: 7px 13px;
   border-radius: 20px;
-  font-size: 0.72em;
+  font-size: 0.75em;
   cursor: pointer;
 }
 
@@ -464,7 +522,7 @@ author_profile: true
   display: flex;
   align-items: center;
   gap: 7px;
-  font-size: 0.72em;
+  font-size: 0.75em;
 }
 
 .legend-circle {
@@ -497,20 +555,20 @@ author_profile: true
   margin: 7px 0;
 }
 
+
 /* =========================================
    RESEARCH TOOLS
 ========================================= */
 
 .research-tools-grid {
   display: grid;
-  grid-template-columns:
-    repeat(3, minmax(0, 1fr));
-  gap: 14px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
 }
 
 .research-tool {
   text-align: center;
-  padding: 20px 10px;
+  padding: 22px 12px;
   background: #f8fafb;
   color: #344e50;
   border: 1px solid #e0e9e9;
@@ -528,15 +586,16 @@ author_profile: true
 }
 
 .tool-title {
-  font-size: 0.81em;
+  font-size: 0.85em;
   font-weight: 700;
 }
 
 .tool-description {
-  font-size: 0.72em;
+  font-size: 0.75em;
   color: #647779;
   margin-top: 6px;
 }
+
 
 /* =========================================
    MOBILE RESPONSIVE DESIGN
@@ -1474,6 +1533,8 @@ Academic Institution
 
 Zoom, pan and select individual markers to explore
 research and academic activities.
+Use the layer control to switch between satellite
+imagery and street maps.
 Locations are approximate.
 
 </p>
@@ -1626,6 +1687,10 @@ class="lightbox-nav-button">
 
 </button>
 
+<span id="lightbox-counter"
+class="lightbox-counter">
+</span>
+
 <button type="button"
 id="next-image"
 class="lightbox-nav-button">
@@ -1652,7 +1717,7 @@ Next →
 
 <script>
 
-document.addEventListener("DOMContentLoaded", function () {
+function initializeResearchPage() {
 
   /* =======================================
      RESEARCH CATEGORY FILTERS
@@ -1670,9 +1735,11 @@ document.addEventListener("DOMContentLoaded", function () {
 
       filterButtons.forEach(function (btn) {
         btn.classList.remove("active");
+        btn.setAttribute("aria-pressed", "false");
       });
 
       button.classList.add("active");
+      button.setAttribute("aria-pressed", "true");
 
       const selectedCategory =
         button.getAttribute("data-filter");
@@ -1716,6 +1783,9 @@ document.addEventListener("DOMContentLoaded", function () {
   const lightboxCaption =
     document.getElementById("lightbox-caption");
 
+  const lightboxCounter =
+    document.getElementById("lightbox-counter");
+
   const imageLinks =
     Array.from(
       document.querySelectorAll(".research-image-link")
@@ -1755,6 +1825,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
     lightboxCaption.textContent =
       caption ? caption.textContent.trim() : "";
+
+    lightboxCounter.textContent =
+      (currentImage + 1) + " / " + imageLinks.length;
 
   }
 
@@ -1844,13 +1917,43 @@ document.addEventListener("DOMContentLoaded", function () {
 
     if (event.key === "ArrowRight") {
 
+      event.preventDefault();
       showImage(currentImage + 1);
 
     }
 
     if (event.key === "ArrowLeft") {
 
+      event.preventDefault();
       showImage(currentImage - 1);
+
+    }
+
+    if (event.key === "Tab") {
+
+      const focusable =
+        lightbox.querySelectorAll("button");
+
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+
+      if (
+        event.shiftKey &&
+        document.activeElement === first
+      ) {
+
+        event.preventDefault();
+        last.focus();
+
+      } else if (
+        !event.shiftKey &&
+        document.activeElement === last
+      ) {
+
+        event.preventDefault();
+        first.focus();
+
+      }
 
     }
 
@@ -1885,7 +1988,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   const streetMap = L.tileLayer(
 
-    "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+    "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
 
     {
 
@@ -1912,7 +2015,7 @@ document.addEventListener("DOMContentLoaded", function () {
       maxZoom: 18,
 
       attribution:
-        "Tiles &copy; Esri and imagery providers"
+        "Tiles &copy; Esri, Maxar, Earthstar Geographics and other imagery contributors"
 
     }
 
@@ -2185,10 +2288,12 @@ document.addEventListener("DOMContentLoaded", function () {
       mapFilterButtons.forEach(function (btn) {
 
         btn.classList.remove("active");
+        btn.setAttribute("aria-pressed", "false");
 
       });
 
       button.classList.add("active");
+      button.setAttribute("aria-pressed", "true");
 
       const selectedCategory =
         button.getAttribute("data-map-filter");
@@ -2248,7 +2353,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     if (!researchLink) return;
 
-    researchLink.addEventListener("click", function (e) {
+    researchLink.onclick = function (e) {
 
       e.preventDefault();
 
@@ -2268,15 +2373,26 @@ document.addEventListener("DOMContentLoaded", function () {
 
       filterButtons.forEach(function (button) {
 
-        button.classList.toggle(
+        const isAll =
+          button.getAttribute("data-filter") === "all";
 
-          "active",
+        button.classList.toggle("active", isAll);
 
-          button.getAttribute("data-filter") === "all"
-
+        button.setAttribute(
+          "aria-pressed",
+          String(isAll)
         );
 
       });
+
+      const details =
+        target.querySelector(".research-details");
+
+      if (details) {
+        details.open = true;
+      }
+
+      researchMap.closePopup();
 
       target.scrollIntoView({
 
@@ -2286,7 +2402,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
       });
 
-    });
+    };
 
   });
 
@@ -2305,6 +2421,24 @@ document.addEventListener("DOMContentLoaded", function () {
 
   }, 300);
 
-});
+}
+
+
+/* =========================================
+   INITIALIZE PAGE
+========================================= */
+
+if (document.readyState === "loading") {
+
+  document.addEventListener(
+    "DOMContentLoaded",
+    initializeResearchPage
+  );
+
+} else {
+
+  initializeResearchPage();
+
+}
 
 </script>
