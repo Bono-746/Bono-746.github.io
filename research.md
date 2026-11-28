@@ -1,3 +1,4 @@
+
 ---
 layout: single
 title: "Research"
@@ -13,16 +14,21 @@ author_profile: true
    GENERAL RESEARCH PAGE
 ========================================= */
 
-.research-container {
-  width: 100%;
-  margin: 0 auto;
-  font-family: inherit;
+.research-intro {
+  font-size: 1.02em;
+  line-height: 1.75;
+  margin-bottom: 20px;
 }
 
-.research-intro {
-  font-size: 0.95em;
+.research-interests {
+  font-size: 0.94em;
   line-height: 1.8;
-  margin-bottom: 25px;
+  padding: 16px 18px;
+  background: #f0f7f6;
+  color: #344c4d;
+  border-left: 4px solid #287f78;
+  border-radius: 6px;
+  margin-bottom: 35px;
 }
 
 .research-section {
@@ -30,143 +36,113 @@ author_profile: true
 }
 
 .research-heading {
-  font-size: 1.4em;
-  margin-bottom: 20px;
-  padding-bottom: 10px;
-  border-bottom: 2px solid #28756b;
+  margin-bottom: 10px;
 }
 
 .research-subtitle {
-  font-size: 0.88em;
+  font-size: 0.91em;
   line-height: 1.7;
-  margin-bottom: 20px;
-  color: #777;
+  color: #687578;
+  margin-bottom: 24px;
 }
-
 
 /* =========================================
-   RESEARCH INTERESTS
+   INTERACTIVE RESEARCH FILTERS
 ========================================= */
 
-.research-interests {
-  background: #f0f7f5;
-  color: #234a43;
-  border-left: 4px solid #28756b;
-  padding: 18px 20px;
-  border-radius: 6px;
-  margin: 20px 0 35px;
-  line-height: 1.9;
-  font-size: 0.88em;
+.research-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 20px 0 26px;
 }
 
+.research-filter {
+  background: #ffffff;
+  color: #287f78;
+  border: 1px solid #b9d5d2;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 0.76em;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.research-filter:hover,
+.research-filter.active {
+  background: #287f78;
+  color: #ffffff;
+  border-color: #287f78;
+}
 
 /* =========================================
-   RESEARCH PROJECT CARDS
+   RESEARCH CARDS
 ========================================= */
-
-.research-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 22px;
-  align-items: start;
-}
 
 .research-card {
-  border: 1px solid #dfe5e3;
+  border: 1px solid #dde5e5;
   border-radius: 12px;
   overflow: hidden;
+  margin-bottom: 28px;
   background: #ffffff;
-  color: #263238;
-  box-shadow: 0 3px 12px rgba(0,0,0,0.06);
-  transition: transform 0.25s ease,
-              box-shadow 0.25s ease;
+  color: #263638;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+  transition: box-shadow 0.25s ease;
 }
 
 .research-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 22px rgba(0,0,0,0.12);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.09);
 }
 
-.research-card-visual {
-  position: relative;
-  height: 210px;
-  overflow: hidden;
-  background: linear-gradient(135deg, #173f39, #559b83);
-  display: flex;
-  align-items: center;
-  justify-content: center;
+.research-card-header {
+  padding: 24px;
+  background: linear-gradient(
+    135deg,
+    #edf7f5,
+    #f7fafb
+  );
+  border-bottom: 1px solid #e3eceb;
 }
 
-.research-image {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-  margin: 0;
+.research-card-body {
+  padding: 24px;
 }
 
-.research-card:hover .research-image {
-  transform: scale(1.035);
-  transition: transform 0.4s ease;
+.research-icon {
+  font-size: 1.9em;
+  margin-bottom: 8px;
 }
 
-.research-placeholder {
-  font-size: 3.5em;
-  color: #ffffff;
-}
-
-.research-card-content {
-  padding: 18px;
-}
-
-.research-card-title {
-  font-size: 1.05em;
+.research-category {
+  color: #287f78;
+  font-size: 0.67em;
   font-weight: 700;
-  line-height: 1.5;
-  margin: 10px 0;
-  color: #244c45;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
 }
 
 .research-location {
-  font-size: 0.70em;
-  font-weight: 600;
-  color: #60716d;
-  text-transform: uppercase;
-  letter-spacing: 1px;
+  font-size: 0.76em;
+  color: #637779;
+  margin-top: 6px;
 }
 
-.research-description {
-  font-size: 0.83em;
+.research-card h3 {
+  color: #233d40;
+  font-size: 1.16em;
+  margin: 12px 0;
+  line-height: 1.4;
+}
+
+.research-card p {
+  font-size: 0.91em;
   line-height: 1.7;
-  color: #465450;
 }
 
-
-/* =========================================
-   RESEARCH STATUS
-========================================= */
-
-.research-status {
-  position: absolute;
-  top: 12px;
-  left: 12px;
-  z-index: 2;
-  background: rgba(255,255,255,0.95);
-  color: #285d52;
-  font-size: 0.62em;
-  font-weight: 700;
-  padding: 5px 11px;
-  border-radius: 20px;
-  letter-spacing: 0.5px;
+.research-card li {
+  font-size: 0.87em;
+  line-height: 1.7;
 }
-
-.status-ongoing {
-  background: #fff3d4;
-  color: #886315;
-}
-
 
 /* =========================================
    RESEARCH METHOD TAGS
@@ -175,208 +151,271 @@ author_profile: true
 .research-tags {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
+  gap: 7px;
   margin: 15px 0;
 }
 
 .research-tag {
-  font-size: 0.68em;
-  background: #e9f3f0;
-  color: #285d52;
-  padding: 5px 10px;
-  border-radius: 20px;
+  padding: 5px 11px;
+  border-radius: 15px;
+  background: #e8f3f1;
+  color: #286960;
+  font-size: 0.69em;
+  font-weight: 500;
 }
-
 
 /* =========================================
-   EXPANDABLE PROJECT DETAILS
+   EXPANDABLE RESEARCH DESCRIPTIONS
 ========================================= */
 
-.research-card details {
-  margin-top: 15px;
-  border-top: 1px solid #e4e9e7;
-  padding-top: 12px;
+.research-details {
+  border: none;
+  margin: 15px 0;
 }
 
-.research-card summary {
-  font-size: 0.8em;
+.research-details summary {
+  font-size: 0.85em;
+  color: #287f78;
   font-weight: 600;
-  color: #28756b;
+  cursor: pointer;
+  padding: 10px 0;
+}
+
+.research-details-content {
+  border-left: 3px solid #a2cbc5;
+  padding: 5px 0 5px 17px;
+  margin-top: 10px;
+}
+
+/* =========================================
+   RESEARCH FIGURES AND OUTPUTS
+========================================= */
+
+.output-heading {
+  color: #344e50;
+  font-size: 1em;
+  margin: 26px 0 14px;
+}
+
+.output-gallery {
+  display: grid;
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin: 18px 0 28px;
+}
+
+.output-figure {
+  margin: 0;
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid #e1e8e8;
+  border-radius: 9px;
+  background: #ffffff;
+}
+
+.output-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 5px;
+  cursor: zoom-in;
+  transition: transform 0.2s ease;
+}
+
+.output-figure img:hover {
+  transform: scale(1.015);
+}
+
+.output-figure figcaption {
+  font-size: 0.73em;
+  line-height: 1.5;
+  text-align: center;
+  color: #617173;
+  margin-top: 12px;
+}
+
+.output-wide {
+  grid-column: 1 / -1;
+}
+
+.figure-number {
+  font-weight: 600;
+  color: #287f78;
+}
+
+.figure-hint {
+  font-size: 0.72em;
+  color: #718184;
+  text-align: center;
+  margin: 8px 0 18px;
+}
+
+/* =========================================
+   FULL-SCREEN IMAGE VIEWER
+========================================= */
+
+.research-lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background: rgba(12, 20, 23, 0.94);
+  padding: 50px 20px 30px;
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.research-lightbox.active {
+  display: flex;
+}
+
+.research-lightbox img {
+  max-width: 92vw;
+  max-height: 80vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 5px;
+  background: #ffffff;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 12px;
+  right: 25px;
+  color: #ffffff;
+  font-size: 36px;
+  background: transparent;
+  border: none;
   cursor: pointer;
 }
 
-.research-card details p {
-  margin: 12px 0 0;
-  font-size: 0.8em;
-  line-height: 1.7;
+.lightbox-caption {
+  color: #ffffff;
+  font-size: 0.85em;
+  text-align: center;
+  margin-top: 15px;
+  max-width: 85vw;
 }
 
-.research-card details ul {
-  padding-left: 18px;
-  margin-top: 10px;
-  font-size: 0.78em;
-  line-height: 1.8;
+.lightbox-navigation {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
 }
 
+.lightbox-nav-button {
+  background: rgba(255,255,255,0.13);
+  color: #ffffff;
+  border: 1px solid rgba(255,255,255,0.4);
+  padding: 8px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+}
 
 /* =========================================
-   INTERACTIVE IMAGE COMPARISON
+   ONGOING RESEARCH
 ========================================= */
 
-.comparison-container {
-  position: relative;
-  width: 100%;
-  aspect-ratio: 16 / 10;
-  overflow: hidden;
-  border-radius: 10px;
-  background: #e8efed;
-  user-select: none;
-  border: 1px solid #dfe5e3;
+.research-status {
+  display: inline-block;
+  background: #fff3d8;
+  color: #916219;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.72em;
+  font-weight: 600;
+  margin-top: 10px;
 }
 
-.comparison-container img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  margin: 0;
+.research-note {
+  padding: 14px 16px;
+  background: #f3f7f8;
+  border-left: 3px solid #7ba7ad;
+  color: #56696e;
+  font-size: 0.8em;
+  line-height: 1.7;
+  border-radius: 5px;
+  margin-top: 18px;
 }
 
-.comparison-overlay {
-  position: absolute;
-  inset: 0;
-  clip-path: inset(0 50% 0 0);
-}
+/* =========================================
+   VITO ANALYSIS WORKFLOW
+========================================= */
 
-.comparison-line {
-  position: absolute;
-  left: 50%;
-  top: 0;
-  bottom: 0;
-  width: 3px;
-  background: white;
-  pointer-events: none;
-}
-
-.comparison-handle {
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  transform: translate(-50%, -50%);
-  background: white;
-  color: #285d52;
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
+.vito-workflow {
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
-  pointer-events: none;
-  font-size: 1.4em;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 20px 0;
 }
 
-.comparison-slider {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  opacity: 0;
-  cursor: ew-resize;
-  margin: 0;
-}
-
-.comparison-container:focus-within {
-  outline: 3px solid #28756b;
-  outline-offset: 3px;
-}
-
-.comparison-label {
-  position: absolute;
-  top: 12px;
-  background: rgba(0,0,0,0.65);
-  color: white;
-  padding: 6px 12px;
-  border-radius: 5px;
-  font-size: 0.7em;
-  pointer-events: none;
-}
-
-.comparison-left {
-  left: 12px;
-}
-
-.comparison-right {
-  right: 12px;
-}
-
-.comparison-instruction {
+.vito-step {
+  flex: 1;
+  min-width: 120px;
+  padding: 14px 8px;
   text-align: center;
-  font-size: 0.78em;
-  color: #28756b;
-  margin-top: 12px;
+  background: #edf6f5;
+  border: 1px solid #d5e7e4;
+  border-radius: 7px;
+  font-size: 0.76em;
+  color: #346d65;
 }
 
-.figure-caption {
-  font-size: 0.78em;
-  color: #777;
-  line-height: 1.6;
-  margin-top: 12px;
-  text-align: center;
+.vito-arrow {
+  color: #729f99;
+  font-weight: 600;
 }
-
 
 /* =========================================
-   RESEARCH WORKFLOW
+   RESEARCH APPROACH
 ========================================= */
 
-.workflow-grid {
+.methodology-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 12px;
-  margin-top: 20px;
 }
 
-.workflow-step {
-  background: #f1f7f5;
-  color: #244c45;
-  border: 1px solid #dce8e4;
-  border-radius: 10px;
-  padding: 20px 10px;
+.methodology-step {
+  position: relative;
   text-align: center;
-  transition: transform 0.25s ease;
+  padding: 20px 12px;
+  background: #f1f7f6;
+  color: #344e50;
+  border: 1px solid #dde9e7;
+  border-radius: 9px;
 }
 
-.workflow-step:hover {
-  transform: translateY(-4px);
-}
-
-.workflow-icon {
-  font-size: 2em;
-  margin-bottom: 8px;
-}
-
-.workflow-number {
-  color: #629287;
-  font-size: 0.65em;
+.step-number {
+  font-size: 0.62em;
+  color: #287f78;
+  letter-spacing: 1.5px;
   font-weight: 700;
-  letter-spacing: 1px;
-  margin-bottom: 8px;
 }
 
-.workflow-title {
-  font-size: 0.78em;
+.step-icon {
+  font-size: 1.9em;
+  margin: 12px 0;
+}
+
+.step-title {
+  font-size: 0.82em;
   font-weight: 700;
   margin-bottom: 8px;
 }
 
-.workflow-text {
-  font-size: 0.68em;
+.step-description {
+  font-size: 0.72em;
   line-height: 1.6;
-  color: #52635f;
+  color: #647779;
 }
-
 
 /* =========================================
    INTERACTIVE RESEARCH MAP
@@ -384,106 +423,169 @@ author_profile: true
 
 #research-map {
   width: 100%;
-  height: 400px;
+  height: 440px;
+  border: 1px solid #d8e3e3;
   border-radius: 10px;
-  border: 1px solid #dfe5e3;
+  background: #eaf1f3;
   z-index: 1;
-  background: #e8efed;
+}
+
+.map-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 15px 0;
+}
+
+.map-filter {
+  border: 1px solid #c9dcd9;
+  background: #ffffff;
+  color: #356e67;
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-size: 0.72em;
+  cursor: pointer;
+}
+
+.map-filter.active,
+.map-filter:hover {
+  background: #287f78;
+  color: #ffffff;
 }
 
 .map-legend {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 20px;
-  font-size: 0.75em;
-  margin-top: 15px;
+  gap: 15px;
+  padding: 16px 0 8px;
 }
 
-.legend-item {
+.map-legend-item {
   display: flex;
   align-items: center;
   gap: 7px;
+  font-size: 0.72em;
 }
 
-.legend-dot {
-  width: 12px;
-  height: 12px;
-  border-radius: 50%;
+.legend-circle {
   display: inline-block;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
 }
 
+.map-note {
+  font-size: 0.73em;
+  line-height: 1.6;
+  text-align: center;
+  color: #6a797b;
+  margin-top: 10px;
+}
+
+.map-popup {
+  min-width: 160px;
+  max-width: 240px;
+}
+
+.map-popup strong {
+  color: #276f67;
+  font-size: 1.05em;
+}
+
+.map-popup p {
+  font-size: 0.88em;
+  margin: 7px 0;
+}
 
 /* =========================================
    RESEARCH TOOLS
 ========================================= */
 
-.tools-grid {
+.research-tools-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
   gap: 14px;
 }
 
-.tool-card {
-  border: 1px solid #dce8e4;
-  background: #f7faf9;
-  border-radius: 10px;
+.research-tool {
   text-align: center;
-  padding: 18px 10px;
-  color: #244c45;
+  padding: 20px 10px;
+  background: #f8fafb;
+  color: #344e50;
+  border: 1px solid #e0e9e9;
+  border-radius: 9px;
   transition: transform 0.2s ease;
 }
 
-.tool-card:hover {
+.research-tool:hover {
   transform: translateY(-4px);
 }
 
 .tool-icon {
   font-size: 1.8em;
-  margin-bottom: 8px;
+  margin-bottom: 10px;
 }
 
 .tool-title {
-  font-size: 0.78em;
+  font-size: 0.81em;
   font-weight: 700;
 }
 
 .tool-description {
-  font-size: 0.65em;
-  color: #52635f;
-  margin-top: 5px;
+  font-size: 0.72em;
+  color: #647779;
+  margin-top: 6px;
 }
 
-
 /* =========================================
-   MOBILE RESPONSIVENESS
+   MOBILE RESPONSIVE DESIGN
 ========================================= */
 
-@media (max-width: 700px) {
+@media (max-width: 900px) {
 
-  .research-grid {
+  .methodology-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+@media (max-width: 650px) {
+
+  .research-card-header,
+  .research-card-body {
+    padding: 17px;
+  }
+
+  .output-gallery {
     grid-template-columns: 1fr;
+    gap: 14px;
   }
 
-  .workflow-grid {
+  .research-tools-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .tools-grid {
+  .methodology-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .research-card-visual {
-    height: 200px;
   }
 
   #research-map {
-    height: 320px;
+    height: 360px;
   }
 
-  .comparison-label {
-    font-size: 0.6em;
-    padding: 4px 8px;
+  .vito-workflow {
+    flex-direction: column;
+  }
+
+  .vito-step {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .vito-arrow {
+    transform: rotate(90deg);
   }
 
 }
@@ -491,12 +593,9 @@ author_profile: true
 </style>
 
 
-<div class="research-container">
-
-
-<!-- =====================================
+<!-- =========================================
      RESEARCH INTRODUCTION
-====================================== -->
+========================================= -->
 
 <div class="research-intro">
 
@@ -504,26 +603,17 @@ My research focuses on understanding environmental processes and landscape dynam
 
 </div>
 
-
-<!-- =====================================
-     RESEARCH INTERESTS
-====================================== -->
-
 <div class="research-interests">
 
 <strong>Research interests:</strong>
-Earth Observation, Remote Sensing, GIS,
-Agricultural Monitoring, Vegetation Dynamics,
-Hydrology, Land Use and Land Cover Change,
-Disaster Risk, Environmental Modelling,
-Machine Learning
+Earth Observation, Remote Sensing, GIS, Agricultural Monitoring, Vegetation Dynamics, Hydrology, Land Use and Land Cover Change, Climate Change, Disaster Risk, Environmental Modelling, Machine Learning.
 
 </div>
 
 
-<!-- =====================================
+<!-- =========================================
      FEATURED RESEARCH
-====================================== -->
+========================================= -->
 
 <section class="research-section">
 
@@ -532,43 +622,57 @@ Machine Learning
 <p class="research-subtitle">
 Selected research projects spanning agricultural monitoring,
 Earth observation, environmental modelling and disaster risk.
+Explore research methodologies, scientific figures and spatial outputs.
 </p>
 
-<div class="research-grid">
+<div class="research-filters">
 
+<button type="button" class="research-filter active"
+data-filter="all">All Research</button>
 
-<!-- PROJECT 1: CROP TYPE MAPPING -->
+<button type="button" class="research-filter"
+data-filter="remote-sensing">Remote Sensing</button>
 
-<article class="research-card">
+<button type="button" class="research-filter"
+data-filter="agriculture">Agriculture</button>
 
-<div class="research-card-visual">
+<button type="button" class="research-filter"
+data-filter="hydrology">Hydrology</button>
 
-<div class="research-placeholder">🛰️</div>
+<button type="button" class="research-filter"
+data-filter="disaster">Disaster Risk</button>
 
-<img class="research-image"
-src="{{ '/images/research/crop_mapping.jpg' | relative_url }}"
-alt="Satellite-based crop-type mapping in Mali"
-loading="lazy"
-onerror="this.style.display='none'">
-
-<span class="research-status">MASTER'S RESEARCH</span>
+<button type="button" class="research-filter"
+data-filter="machine-learning">Machine Learning</button>
 
 </div>
 
-<div class="research-card-content">
+
+<!-- =========================================
+     PROJECT 1: MASTER'S RESEARCH
+========================================= -->
+
+<article class="research-card"
+id="crop-mapping"
+data-category="remote-sensing agriculture machine-learning">
+
+<div class="research-card-header">
+
+<div class="research-icon">🛰️</div>
+
+<div class="research-category">
+Master's Research
+</div>
 
 <div class="research-location">
-Mali, West Africa
+Dioïla, Mali, West Africa
 </div>
 
-<h3 class="research-card-title">
-Satellite-Based Crop Type Mapping
-</h3>
+<h3>Satellite-Based Crop Type Mapping</h3>
 
-<p class="research-description">
-Mapping crop types in smallholder agricultural
-systems using multi-temporal optical and radar
-satellite observations.
+<p>
+Mapping crop types in smallholder agricultural systems using
+multi-temporal optical and radar satellite observations.
 </p>
 
 <div class="research-tags">
@@ -577,18 +681,25 @@ satellite observations.
 <span class="research-tag">Sentinel-2</span>
 <span class="research-tag">Random Forest</span>
 <span class="research-tag">Google Earth Engine</span>
+<span class="research-tag">Agricultural Monitoring</span>
 
 </div>
 
-<details>
+</div>
+
+<div class="research-card-body">
+
+<details class="research-details">
 
 <summary>Explore research</summary>
 
+<div class="research-details-content">
+
 <p>
-This research investigates the integration of optical
-and synthetic aperture radar observations for crop-type
-mapping in heterogeneous smallholder agricultural
-landscapes in the cotton belt of Mali.
+This research investigates the integration of optical and
+synthetic aperture radar observations for crop-type mapping
+in heterogeneous smallholder agricultural landscapes in the
+cotton belt of Mali.
 </p>
 
 <ul>
@@ -597,45 +708,158 @@ landscapes in the cotton belt of Mali.
 <li>Seasonal crop discrimination</li>
 <li>Machine learning classification</li>
 <li>Classification accuracy assessment</li>
+<li>Satellite predictor importance analysis</li>
 </ul>
+
+</div>
 
 </details>
 
+<h4 class="output-heading">
+Study Area and Research Workflow
+</h4>
+
+<div class="output-gallery">
+
+<figure class="output-figure">
+
+<a href="/images/study_Area_Map.jpg"
+class="research-image-link">
+
+<img
+src="/images/study_Area_Map.jpg"
+alt="Study area of crop mapping research in Mali"
+loading="lazy">
+
+</a>
+
+<figcaption>
+<span class="figure-number">Figure 1.</span>
+Study area and geographical context of the research.
+</figcaption>
+
+</figure>
+
+<figure class="output-figure">
+
+<a href="/images/workflow.jpg"
+class="research-image-link">
+
+<img
+src="/images/workflow.jpg"
+alt="Satellite-based crop classification workflow"
+loading="lazy">
+
+</a>
+
+<figcaption>
+<span class="figure-number">Figure 2.</span>
+Research methodology and satellite data processing workflow.
+</figcaption>
+
+</figure>
+
 </div>
+
+<h4 class="output-heading">
+Crop Classification and Research Outputs
+</h4>
+
+<div class="output-gallery">
+
+<figure class="output-figure output-wide">
+
+<a href="/images/Crop_Classification_Map.jpg"
+class="research-image-link">
+
+<img
+src="/images/Crop_Classification_Map.jpg"
+alt="Satellite-based crop classification map of Mali"
+loading="lazy">
+
+</a>
+
+<figcaption>
+<span class="figure-number">Figure 3.</span>
+Satellite-based crop-type classification results
+in the smallholder agricultural landscape of Mali.
+</figcaption>
+
+</figure>
+
+<figure class="output-figure">
+
+<a href="/images/Feature_Importance_Graph_1.png"
+class="research-image-link">
+
+<img
+src="/images/Feature_Importance_Graph_1.png"
+alt="Feature importance analysis graph one"
+loading="lazy">
+
+</a>
+
+<figcaption>
+<span class="figure-number">Figure 4.</span>
+Feature importance analysis of satellite-derived predictors.
+</figcaption>
+
+</figure>
+
+<figure class="output-figure">
+
+<a href="/images/Feature_Importance_Graph_2.png"
+class="research-image-link">
+
+<img
+src="/images/Feature_Importance_Graph_2.png"
+alt="Feature importance analysis graph two"
+loading="lazy">
+
+</a>
+
+<figcaption>
+<span class="figure-number">Figure 5.</span>
+Additional analysis of predictor importance
+for crop-type classification.
+</figcaption>
+
+</figure>
+
+</div>
+
+<p class="figure-hint">
+Click any figure to enlarge it and browse the research outputs.
+</p>
+
+</div>
+
 </article>
 
 
-<!-- PROJECT 2: ALPHAEARTH -->
+<!-- =========================================
+     PROJECT 2: ALPHAEARTH
+========================================= -->
 
-<article class="research-card">
+<article class="research-card"
+id="alphaearth"
+data-category="remote-sensing agriculture machine-learning">
 
-<div class="research-card-visual">
+<div class="research-card-header">
 
-<div class="research-placeholder">🌐</div>
+<div class="research-icon">🌐</div>
 
-<img class="research-image"
-src="{{ '/images/research/alphaearth.jpg' | relative_url }}"
-alt="AlphaEarth satellite embeddings"
-loading="lazy"
-onerror="this.style.display='none'">
-
-<span class="research-status status-ongoing">
-ONGOING RESEARCH
-</span>
-
+<div class="research-category">
+Ongoing Research
 </div>
-
-<div class="research-card-content">
 
 <div class="research-location">
 Mali, West Africa
 </div>
 
-<h3 class="research-card-title">
-Satellite Embeddings for Agricultural Mapping
-</h3>
+<h3>Satellite Embeddings for Agricultural Mapping</h3>
 
-<p class="research-description">
+<p>
 Exploring satellite-based feature embeddings for
 crop-type classification and agricultural monitoring.
 </p>
@@ -649,122 +873,251 @@ crop-type classification and agricultural monitoring.
 
 </div>
 
-<details>
+<span class="research-status">
+Research in Progress
+</span>
+
+</div>
+
+<div class="research-card-body">
+
+<details class="research-details">
 
 <summary>Explore research</summary>
 
+<div class="research-details-content">
+
 <p>
 This ongoing research explores the application of
-AlphaEarth satellite embeddings to agricultural
-classification and investigates their potential
-relative to conventional satellite-derived features.
+AlphaEarth satellite embeddings to agricultural classification
+and investigates their potential relative to conventional
+satellite-derived features.
 </p>
 
 <ul>
 <li>64-dimensional satellite embeddings</li>
-<li>Feature representation</li>
+<li>Satellite feature representation</li>
 <li>Crop-type classification</li>
 <li>Comparative model evaluation</li>
+<li>Repeated model validation</li>
 <li>Classification uncertainty</li>
 </ul>
 
+</div>
+
 </details>
 
+<div class="research-note">
+
+This research is currently in progress.
+Research figures, classification outputs and comparative
+performance assessments will be added following completion
+of the analysis.
+
 </div>
+
+</div>
+
 </article>
 
 
-<!-- PROJECT 3: LAND COVER VALIDATION -->
+<!-- =========================================
+     PROJECT 3: VITO INTERNSHIP
+========================================= -->
 
-<article class="research-card">
+<article class="research-card"
+id="vito-research"
+data-category="remote-sensing agriculture">
 
-<div class="research-card-visual">
+<div class="research-card-header">
 
-<div class="research-placeholder">🗺️</div>
+<div class="research-icon">🗺️</div>
 
-<img class="research-image"
-src="{{ '/images/research/landcover.jpg' | relative_url }}"
-alt="High-resolution land-cover product evaluation"
-loading="lazy"
-onerror="this.style.display='none'">
-
-<span class="research-status">RESEARCH INTERNSHIP</span>
-
+<div class="research-category">
+Research Internship
 </div>
-
-<div class="research-card-content">
 
 <div class="research-location">
 VITO Remote Sensing, Belgium
 </div>
 
-<h3 class="research-card-title">
-Land Cover Product Evaluation and Validation
-</h3>
+<h3>Land Cover Product Evaluation and Validation</h3>
 
-<p class="research-description">
-Evaluation of high-resolution land-cover products
-to assess their quality and suitability for
-environmental applications.
+<p>
+Evaluation of high-resolution land-cover products and
+satellite-derived agricultural information to assess
+their quality and suitability for environmental applications.
 </p>
 
 <div class="research-tags">
 
 <span class="research-tag">Land Cover</span>
-<span class="research-tag">Validation</span>
+<span class="research-tag">Product Validation</span>
 <span class="research-tag">Earth Observation</span>
+<span class="research-tag">NDVI</span>
 <span class="research-tag">GIS</span>
 
 </div>
 
-<details>
+</div>
+
+<div class="research-card-body">
+
+<details class="research-details">
 
 <summary>Explore research</summary>
 
+<div class="research-details-content">
+
 <p>
-Research internship experience at VITO Remote
-Sensing focusing on the evaluation and validation
-of high-resolution land-cover products.
+Research internship experience at VITO Remote Sensing
+focusing on the evaluation and validation of high-resolution
+land-cover products and agricultural information.
+The analysis combines statistical assessment,
+spatial investigation and satellite-derived vegetation
+time series.
 </p>
+
+<ul>
+<li>Land-cover product evaluation</li>
+<li>Statistical analysis of harvest-date information</li>
+<li>Spatial distribution of agricultural outliers</li>
+<li>NDVI time-series analysis</li>
+<li>Satellite-based validation</li>
+</ul>
+
+</div>
 
 </details>
 
+<h4 class="output-heading">
+Research Approach
+</h4>
+
+<div class="vito-workflow">
+
+<div class="vito-step">
+📊<br>
+Statistical Detection
 </div>
+
+<span class="vito-arrow">→</span>
+
+<div class="vito-step">
+🗺️<br>
+Spatial Analysis
+</div>
+
+<span class="vito-arrow">→</span>
+
+<div class="vito-step">
+🌱<br>
+NDVI Validation
+</div>
+
+</div>
+
+<h4 class="output-heading">
+Research Outputs
+</h4>
+
+<div class="output-gallery">
+
+<figure class="output-figure">
+
+<a href="/images/statistical_analysis.png"
+class="research-image-link">
+
+<img
+src="/images/statistical_analysis.png"
+alt="Statistical analysis of agricultural harvest dates"
+loading="lazy">
+
+</a>
+
+<figcaption>
+<span class="figure-number">Figure 6.</span>
+Statistical and agronomic assessment of wheat
+harvest-date distributions in Belgium and Sweden.
+</figcaption>
+
+</figure>
+
+<figure class="output-figure">
+
+<a href="/images/spatial_distribution.png"
+class="research-image-link">
+
+<img
+src="/images/spatial_distribution.png"
+alt="Spatial distribution of agricultural outliers"
+loading="lazy">
+
+</a>
+
+<figcaption>
+<span class="figure-number">Figure 7.</span>
+Spatial distribution of wheat harvest-date outliers.
+</figcaption>
+
+</figure>
+
+<figure class="output-figure output-wide">
+
+<a href="/images/NDVI.png"
+class="research-image-link">
+
+<img
+src="/images/NDVI.png"
+alt="NDVI time series analysis and validation"
+loading="lazy">
+
+</a>
+
+<figcaption>
+<span class="figure-number">Figure 8.</span>
+NDVI time-series assessment of wheat
+harvest-date outliers.
+</figcaption>
+
+</figure>
+
+</div>
+
+<p class="figure-hint">
+Click any figure to explore the full-resolution research output.
+</p>
+
+</div>
+
 </article>
 
 
-<!-- PROJECT 4: FLOOD SUSCEPTIBILITY -->
+<!-- =========================================
+     PROJECT 4: FLOOD SUSCEPTIBILITY
+========================================= -->
 
-<article class="research-card">
+<article class="research-card"
+id="flood-research"
+data-category="hydrology disaster">
 
-<div class="research-card-visual">
+<div class="research-card-header">
 
-<div class="research-placeholder">🌊</div>
+<div class="research-icon">🌊</div>
 
-<img class="research-image"
-src="{{ '/images/research/flood.jpg' | relative_url }}"
-alt="Flood susceptibility mapping in Bangladesh"
-loading="lazy"
-onerror="this.style.display='none'">
-
-<span class="research-status">RESEARCH EXPERIENCE</span>
-
+<div class="research-category">
+Research Experience
 </div>
-
-<div class="research-card-content">
 
 <div class="research-location">
 Bangladesh
 </div>
 
-<h3 class="research-card-title">
-Flood Susceptibility and Disaster Risk
-</h3>
+<h3>Flood Susceptibility and Disaster Risk</h3>
 
-<p class="research-description">
-Understanding spatial patterns of flood
-susceptibility and environmental hazards
-through geospatial techniques.
+<p>
+Understanding spatial patterns of flood susceptibility
+and environmental hazards through geospatial techniques.
 </p>
 
 <div class="research-tags">
@@ -776,55 +1129,63 @@ through geospatial techniques.
 
 </div>
 
-<details>
+</div>
+
+<div class="research-card-body">
+
+<details class="research-details">
 
 <summary>Explore research</summary>
 
+<div class="research-details-content">
+
 <p>
-Research experience investigating flood
-susceptibility and the spatial distribution
-of environmental hazards in riverine
-landscapes of Bangladesh.
+Research experience investigating flood susceptibility
+and the spatial distribution of environmental hazards
+in riverine landscapes of Bangladesh.
 </p>
+
+<ul>
+<li>Spatial assessment of flood susceptibility</li>
+<li>Environmental and hydrological factors</li>
+<li>Geospatial hazard mapping</li>
+<li>Disaster risk assessment</li>
+</ul>
+
+</div>
 
 </details>
 
 </div>
+
 </article>
 
 
-<!-- PROJECT 5: DROUGHT RISK -->
+<!-- =========================================
+     PROJECT 5: DROUGHT RESEARCH
+========================================= -->
 
-<article class="research-card">
+<article class="research-card"
+id="drought-research"
+data-category="agriculture hydrology disaster">
 
-<div class="research-card-visual">
+<div class="research-card-header">
 
-<div class="research-placeholder">☀️</div>
+<div class="research-icon">☀️</div>
 
-<img class="research-image"
-src="{{ '/images/research/drought.jpg' | relative_url }}"
-alt="Agricultural drought and drought risk assessment"
-loading="lazy"
-onerror="this.style.display='none'">
-
-<span class="research-status">RESEARCH EXPERIENCE</span>
-
+<div class="research-category">
+Research Experience
 </div>
-
-<div class="research-card-content">
 
 <div class="research-location">
 Lower Teesta Basin, Bangladesh
 </div>
 
-<h3 class="research-card-title">
-Drought Risk and Agricultural Vulnerability
-</h3>
+<h3>Drought Risk and Agricultural Vulnerability</h3>
 
-<p class="research-description">
-Exploring agricultural drought risk and
-the relationship between environmental
-conditions and human vulnerability.
+<p>
+Exploring agricultural drought risk and the relationship
+between environmental conditions and human vulnerability.
 </p>
 
 <div class="research-tags">
@@ -836,52 +1197,61 @@ conditions and human vulnerability.
 
 </div>
 
-<details>
+</div>
+
+<div class="research-card-body">
+
+<details class="research-details">
 
 <summary>Explore research</summary>
 
+<div class="research-details-content">
+
 <p>
-Investigation of drought-related challenges
-and the differences between perceived and
-assessed drought risks in the Lower Teesta
-Basin of Bangladesh.
+Investigation of drought-related challenges and
+the differences between perceived and assessed drought
+risks in the Lower Teesta Basin of Bangladesh.
 </p>
+
+<ul>
+<li>Agricultural drought assessment</li>
+<li>Environmental vulnerability</li>
+<li>Perceived and assessed drought risks</li>
+<li>Human dimensions of environmental hazards</li>
+</ul>
+
+</div>
 
 </details>
 
 </div>
+
 </article>
 
 
-<!-- PROJECT 6: CROP YIELD -->
+<!-- =========================================
+     PROJECT 6: YIELD MODELLING
+========================================= -->
 
-<article class="research-card">
+<article class="research-card"
+id="yield-research"
+data-category="agriculture machine-learning">
 
-<div class="research-card-visual">
+<div class="research-card-header">
 
-<div class="research-placeholder">🌾</div>
+<div class="research-icon">🌾</div>
 
-<img class="research-image"
-src="{{ '/images/research/rice_yield.jpg' | relative_url }}"
-alt="Agricultural yield modelling"
-loading="lazy"
-onerror="this.style.display='none'">
-
-<span class="research-status">RESEARCH EXPERIENCE</span>
-
+<div class="research-category">
+Research Experience
 </div>
-
-<div class="research-card-content">
 
 <div class="research-location">
 Bangladesh
 </div>
 
-<h3 class="research-card-title">
-Agricultural Yield Modelling
-</h3>
+<h3>Agricultural Yield Modelling</h3>
 
-<p class="research-description">
+<p>
 Investigating crop productivity and environmental
 influences on agricultural production using
 data-driven approaches.
@@ -892,104 +1262,48 @@ data-driven approaches.
 <span class="research-tag">Crop Yield</span>
 <span class="research-tag">Random Forest</span>
 <span class="research-tag">Agricultural Modelling</span>
+<span class="research-tag">Machine Learning</span>
 
 </div>
 
-<details>
+</div>
+
+<div class="research-card-body">
+
+<details class="research-details">
 
 <summary>Explore research</summary>
 
+<div class="research-details-content">
+
 <p>
-Research on agricultural productivity,
-including the application of machine learning
-to rice-yield modelling and the investigation
-of environmental influences on crop production.
+Research on agricultural productivity, including
+the application of machine learning to rice-yield
+modelling and the investigation of environmental
+influences on crop production.
 </p>
+
+<ul>
+<li>Agricultural productivity assessment</li>
+<li>Machine learning-based yield modelling</li>
+<li>Environmental predictor analysis</li>
+<li>Climate and crop productivity relationships</li>
+</ul>
+
+</div>
 
 </details>
 
 </div>
+
 </article>
 
-</div>
-
 </section>
 
 
-<!-- =====================================
-     INTERACTIVE SATELLITE COMPARISON
-====================================== -->
-
-<section class="research-section"
-id="comparisonSection"
-hidden>
-
-<h2 class="research-heading">
-Interactive Research Visualization
-</h2>
-
-<p class="research-subtitle">
-Explore the relationship between satellite observations
-and classified agricultural landscapes by moving
-the slider below.
-</p>
-
-<div class="comparison-container">
-
-<img
-id="classifiedImage"
-src="{{ '/images/research/classified_map.jpg' | relative_url }}"
-alt="Classified crop-type map">
-
-<div class="comparison-overlay"
-id="comparisonOverlay">
-
-<img
-id="satelliteImage"
-src="{{ '/images/research/sentinel2.jpg' | relative_url }}"
-alt="Sentinel-2 satellite imagery">
-
-</div>
-
-<div class="comparison-line"
-id="comparisonLine"></div>
-
-<div class="comparison-handle"
-id="comparisonHandle">↔</div>
-
-<input type="range"
-min="0"
-max="100"
-value="50"
-class="comparison-slider"
-id="comparisonSlider"
-aria-label="Compare satellite imagery and crop classification">
-
-<span class="comparison-label comparison-left">
-Sentinel-2
-</span>
-
-<span class="comparison-label comparison-right">
-Crop Classification
-</span>
-
-</div>
-
-<div class="comparison-instruction">
-← Drag the slider to compare the two layers →
-</div>
-
-<p class="figure-caption">
-Satellite imagery and corresponding crop-type
-classification for the same agricultural study area.
-</p>
-
-</section>
-
-
-<!-- =====================================
+<!-- =========================================
      RESEARCH METHODOLOGY
-====================================== -->
+========================================= -->
 
 <section class="research-section">
 
@@ -998,78 +1312,74 @@ Research Approach
 </h2>
 
 <p class="research-subtitle">
-Integrating satellite observations, geospatial
-techniques and data-driven modelling to investigate
-environmental processes.
+Integrating satellite observations, geospatial techniques
+and data-driven modelling to investigate environmental processes.
 </p>
 
-<div class="workflow-grid">
+<div class="methodology-grid">
 
-<div class="workflow-step">
+<div class="methodology-step">
 
-<div class="workflow-number">STEP 01</div>
+<div class="step-number">STEP 01</div>
 
-<div class="workflow-icon">🛰️</div>
+<div class="step-icon">🛰️</div>
 
-<div class="workflow-title">
+<div class="step-title">
 Data Acquisition
 </div>
 
-<div class="workflow-text">
+<div class="step-description">
 Satellite observations, field measurements
 and reference datasets
 </div>
 
 </div>
 
+<div class="methodology-step">
 
-<div class="workflow-step">
+<div class="step-number">STEP 02</div>
 
-<div class="workflow-number">STEP 02</div>
+<div class="step-icon">⚙️</div>
 
-<div class="workflow-icon">⚙️</div>
-
-<div class="workflow-title">
+<div class="step-title">
 Data Processing
 </div>
 
-<div class="workflow-text">
+<div class="step-description">
 Preprocessing, feature extraction
 and data integration
 </div>
 
 </div>
 
+<div class="methodology-step">
 
-<div class="workflow-step">
+<div class="step-number">STEP 03</div>
 
-<div class="workflow-number">STEP 03</div>
+<div class="step-icon">📊</div>
 
-<div class="workflow-icon">📊</div>
-
-<div class="workflow-title">
+<div class="step-title">
 Modelling
 </div>
 
-<div class="workflow-text">
+<div class="step-description">
 Machine learning, spatial analysis
 and environmental modelling
 </div>
 
 </div>
 
+<div class="methodology-step">
 
-<div class="workflow-step">
+<div class="step-number">STEP 04</div>
 
-<div class="workflow-number">STEP 04</div>
+<div class="step-icon">🗺️</div>
 
-<div class="workflow-icon">🗺️</div>
-
-<div class="workflow-title">
+<div class="step-title">
 Evaluation
 </div>
 
-<div class="workflow-text">
+<div class="step-description">
 Validation, interpretation,
 mapping and visualization
 </div>
@@ -1081,9 +1391,9 @@ mapping and visualization
 </section>
 
 
-<!-- =====================================
-     GEOGRAPHICAL RESEARCH FOOTPRINT
-====================================== -->
+<!-- =========================================
+     INTERACTIVE GEOGRAPHICAL RESEARCH MAP
+========================================= -->
 
 <section class="research-section">
 
@@ -1092,49 +1402,89 @@ Geographical Research Footprint
 </h2>
 
 <p class="research-subtitle">
-Explore geographical locations associated with
-my research, academic experience and international
-collaboration.
+Explore geographical locations associated with my research,
+academic experience and international collaboration.
+Select a category or click individual map markers
+to learn more about each location.
 </p>
 
+<div class="map-filters">
+
+<button type="button"
+class="map-filter active"
+data-map-filter="all">
+All Locations
+</button>
+
+<button type="button"
+class="map-filter"
+data-map-filter="research">
+Study Areas
+</button>
+
+<button type="button"
+class="map-filter"
+data-map-filter="institution">
+Research Institutions
+</button>
+
+<button type="button"
+class="map-filter"
+data-map-filter="academic">
+Universities
+</button>
+
+</div>
+
 <div id="research-map"
-role="region"
-aria-label="Interactive map of research locations">
+aria-label="Interactive geographical research footprint">
 </div>
 
 <div class="map-legend">
 
-<div class="legend-item">
-<span class="legend-dot"
-style="background:#28756b;"></span>
+<div class="map-legend-item">
+
+<span class="legend-circle"
+style="background:#d97732;"></span>
+
 Research Study Area
+
 </div>
 
-<div class="legend-item">
-<span class="legend-dot"
-style="background:#3978b8;"></span>
+<div class="map-legend-item">
+
+<span class="legend-circle"
+style="background:#287f78;"></span>
+
 Research Institution
+
 </div>
 
-<div class="legend-item">
-<span class="legend-dot"
-style="background:#d79535;"></span>
+<div class="map-legend-item">
+
+<span class="legend-circle"
+style="background:#487ab5;"></span>
+
 Academic Institution
-</div>
 
 </div>
 
-<p class="figure-caption">
-Click on individual markers to explore research
-and academic activities. Locations are approximate.
+</div>
+
+<p class="map-note">
+
+Zoom, pan and select individual markers to explore
+research and academic activities.
+Locations are approximate.
+
 </p>
 
 </section>
 
 
-<!-- =====================================
+<!-- =========================================
      RESEARCH TOOLS AND TECHNOLOGIES
-====================================== -->
+========================================= -->
 
 <section class="research-section">
 
@@ -1142,10 +1492,16 @@ and academic activities. Locations are approximate.
 Research Tools and Technologies
 </h2>
 
-<div class="tools-grid">
+<p class="research-subtitle">
 
+Tools and computational approaches used for
+Earth observation, spatial analysis and environmental modelling.
 
-<div class="tool-card">
+</p>
+
+<div class="research-tools-grid">
+
+<div class="research-tool">
 
 <div class="tool-icon">🌍</div>
 
@@ -1159,8 +1515,7 @@ Satellite data processing
 
 </div>
 
-
-<div class="tool-card">
+<div class="research-tool">
 
 <div class="tool-icon">🐍</div>
 
@@ -1174,8 +1529,7 @@ Data analysis and modelling
 
 </div>
 
-
-<div class="tool-card">
+<div class="research-tool">
 
 <div class="tool-icon">🗺️</div>
 
@@ -1189,8 +1543,7 @@ Geospatial analysis
 
 </div>
 
-
-<div class="tool-card">
+<div class="research-tool">
 
 <div class="tool-icon">📍</div>
 
@@ -1204,8 +1557,7 @@ Spatial analysis and mapping
 
 </div>
 
-
-<div class="tool-card">
+<div class="research-tool">
 
 <div class="tool-icon">🛰️</div>
 
@@ -1219,8 +1571,7 @@ Optical and radar observations
 
 </div>
 
-
-<div class="tool-card">
+<div class="research-tool">
 
 <div class="tool-icon">📈</div>
 
@@ -1234,320 +1585,727 @@ Classification and prediction
 
 </div>
 
-
 </div>
 
 </section>
 
+
+<!-- =========================================
+     FULL-SCREEN RESEARCH FIGURE VIEWER
+========================================= -->
+
+<div id="research-lightbox"
+class="research-lightbox"
+role="dialog"
+aria-modal="true"
+aria-label="Research figure viewer"
+aria-hidden="true">
+
+<button type="button"
+class="lightbox-close"
+id="lightbox-close"
+aria-label="Close image viewer">
+
+&times;
+
+</button>
+
+<img id="lightbox-image"
+alt="Enlarged research figure">
+
+<div id="lightbox-caption"
+class="lightbox-caption">
+</div>
+
+<div class="lightbox-navigation">
+
+<button type="button"
+id="previous-image"
+class="lightbox-nav-button">
+
+← Previous
+
+</button>
+
+<button type="button"
+id="next-image"
+class="lightbox-nav-button">
+
+Next →
+
+</button>
+
+</div>
+
 </div>
 
 
-<!-- =====================================
+<!-- =========================================
      LEAFLET LIBRARY
-====================================== -->
+========================================= -->
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
 
-<!-- =====================================
+<!-- =========================================
      JAVASCRIPT
-====================================== -->
+========================================= -->
 
 <script>
 
-(function () {
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* =======================================
+     RESEARCH CATEGORY FILTERS
+  ======================================= */
+
+  const filterButtons =
+    document.querySelectorAll(".research-filter");
+
+  const researchCards =
+    document.querySelectorAll(".research-card");
+
+  filterButtons.forEach(function (button) {
+
+    button.addEventListener("click", function () {
+
+      filterButtons.forEach(function (btn) {
+        btn.classList.remove("active");
+      });
+
+      button.classList.add("active");
+
+      const selectedCategory =
+        button.getAttribute("data-filter");
+
+      researchCards.forEach(function (card) {
+
+        const categories =
+          (card.getAttribute("data-category") || "")
+          .split(" ");
+
+        if (
+          selectedCategory === "all" ||
+          categories.includes(selectedCategory)
+        ) {
+
+          card.style.display = "";
+
+        } else {
+
+          card.style.display = "none";
+
+        }
+
+      });
+
+    });
+
+  });
 
 
-  /* IMAGE COMPARISON */
+  /* =======================================
+     INTERACTIVE IMAGE VIEWER
+  ======================================= */
 
-  const slider = document.getElementById(
-    "comparisonSlider"
-  );
+  const lightbox =
+    document.getElementById("research-lightbox");
 
-  const overlay = document.getElementById(
-    "comparisonOverlay"
-  );
+  const lightboxImage =
+    document.getElementById("lightbox-image");
 
-  const line = document.getElementById(
-    "comparisonLine"
-  );
+  const lightboxCaption =
+    document.getElementById("lightbox-caption");
 
-  const handle = document.getElementById(
-    "comparisonHandle"
-  );
+  const imageLinks =
+    Array.from(
+      document.querySelectorAll(".research-image-link")
+    );
 
-  const comparisonSection = document.getElementById(
-    "comparisonSection"
-  );
+  const closeButton =
+    document.getElementById("lightbox-close");
 
-  const satelliteImage = document.getElementById(
-    "satelliteImage"
-  );
+  let currentImage = 0;
+  let previousFocus = null;
+  let previousOverflow = "";
 
-  const classifiedImage = document.getElementById(
-    "classifiedImage"
-  );
+  function showImage(index) {
 
+    if (!imageLinks.length) return;
 
-  /* Only show the comparison when both images exist */
+    currentImage =
+      (index + imageLinks.length) % imageLinks.length;
 
-  function checkComparisonImages() {
+    const selectedLink =
+      imageLinks[currentImage];
 
-    if (
-      satelliteImage &&
-      classifiedImage &&
-      comparisonSection &&
-      satelliteImage.complete &&
-      classifiedImage.complete &&
-      satelliteImage.naturalWidth > 0 &&
-      classifiedImage.naturalWidth > 0
-    ) {
+    const figure =
+      selectedLink.closest("figure");
 
-      comparisonSection.hidden = false;
+    const image =
+      selectedLink.querySelector("img");
 
+    const caption =
+      figure.querySelector("figcaption");
+
+    lightboxImage.src =
+      selectedLink.getAttribute("href");
+
+    lightboxImage.alt =
+      image ? image.alt : "Research figure";
+
+    lightboxCaption.textContent =
+      caption ? caption.textContent.trim() : "";
+
+  }
+
+  function openLightbox(index) {
+
+    previousFocus = document.activeElement;
+    previousOverflow = document.body.style.overflow;
+
+    showImage(index);
+
+    lightbox.classList.add("active");
+
+    lightbox.setAttribute("aria-hidden", "false");
+
+    document.body.style.overflow = "hidden";
+
+    closeButton.focus();
+
+  }
+
+  function closeLightbox() {
+
+    lightbox.classList.remove("active");
+
+    lightbox.setAttribute("aria-hidden", "true");
+
+    document.body.style.overflow = previousOverflow;
+
+    if (previousFocus) {
+      previousFocus.focus();
     }
 
   }
 
-  if (satelliteImage && classifiedImage) {
+  imageLinks.forEach(function (link, index) {
 
-    satelliteImage.addEventListener(
-      "load",
-      checkComparisonImages
-    );
+    link.addEventListener("click", function (event) {
 
-    classifiedImage.addEventListener(
-      "load",
-      checkComparisonImages
-    );
+      event.preventDefault();
 
-    checkComparisonImages();
-
-  }
-
-
-  /* Slider movement */
-
-  if (slider && overlay && line && handle) {
-
-    slider.addEventListener("input", function () {
-
-      const value = Number(this.value);
-
-      overlay.style.clipPath =
-        "inset(0 " + (100 - value) + "% 0 0)";
-
-      line.style.left = value + "%";
-
-      handle.style.left = value + "%";
+      openLightbox(index);
 
     });
 
+  });
+
+  closeButton.addEventListener(
+    "click",
+    closeLightbox
+  );
+
+  document.getElementById("previous-image")
+    .addEventListener("click", function () {
+
+      showImage(currentImage - 1);
+
+    });
+
+  document.getElementById("next-image")
+    .addEventListener("click", function () {
+
+      showImage(currentImage + 1);
+
+    });
+
+  lightbox.addEventListener("click", function (event) {
+
+    if (event.target === lightbox) {
+
+      closeLightbox();
+
+    }
+
+  });
+
+  document.addEventListener("keydown", function (event) {
+
+    if (!lightbox.classList.contains("active")) {
+      return;
+    }
+
+    if (event.key === "Escape") {
+
+      closeLightbox();
+
+    }
+
+    if (event.key === "ArrowRight") {
+
+      showImage(currentImage + 1);
+
+    }
+
+    if (event.key === "ArrowLeft") {
+
+      showImage(currentImage - 1);
+
+    }
+
+  });
+
+
+  /* =======================================
+     INTERACTIVE LEAFLET MAP
+  ======================================= */
+
+  if (typeof L === "undefined") {
+
+    document.getElementById("research-map").textContent =
+      "The interactive map could not load. Please refresh the page.";
+
+    return;
+
   }
 
+  const researchMap = L.map("research-map", {
 
-  /* INTERACTIVE RESEARCH MAP */
+    scrollWheelZoom: false,
 
-  if (
-    typeof L !== "undefined" &&
-    document.getElementById("research-map")
-  ) {
+    worldCopyJump: true,
 
-    const researchMap = L.map(
-      "research-map",
+    minZoom: 2
+
+  }).setView([30, 30], 2);
+
+
+  /* BASE MAP */
+
+  const streetMap = L.tileLayer(
+
+    "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+
+    {
+
+      maxZoom: 19,
+
+      attribution:
+        '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+
+    }
+
+  );
+
+  streetMap.addTo(researchMap);
+
+
+  /* SATELLITE BASE MAP */
+
+  const satelliteMap = L.tileLayer(
+
+    "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+
+    {
+
+      maxZoom: 18,
+
+      attribution:
+        "Tiles &copy; Esri and imagery providers"
+
+    }
+
+  );
+
+
+  /* MAP LAYER SWITCHER */
+
+  const baseMaps = {
+
+    "Street Map": streetMap,
+
+    "Satellite Imagery": satelliteMap
+
+  };
+
+  L.control.layers(baseMaps, null, {
+
+    position: "topright"
+
+  }).addTo(researchMap);
+
+
+  /* SCALE BAR */
+
+  L.control.scale({
+
+    imperial: false,
+
+    position: "bottomleft"
+
+  }).addTo(researchMap);
+
+
+  /* RESEARCH LOCATIONS */
+
+  const locations = [
+
+    {
+
+      name: "Dioïla, Mali",
+
+      coordinates: [12.49, -6.79],
+
+      category: "research",
+
+      color: "#d97732",
+
+      title: "Satellite-Based Crop Type Mapping",
+
+      description:
+        "Multi-temporal Sentinel-1 and Sentinel-2 crop classification in smallholder agricultural systems.",
+
+      link: "#crop-mapping"
+
+    },
+
+    {
+
+      name: "Lower Teesta Basin, Bangladesh",
+
+      coordinates: [25.72, 89.38],
+
+      category: "research",
+
+      color: "#d97732",
+
+      title: "Flood and Drought Risk Research",
+
+      description:
+        "Research on flood susceptibility, agricultural drought and environmental vulnerability.",
+
+      link: "#drought-research"
+
+    },
+
+    {
+
+      name: "Bangladesh",
+
+      coordinates: [24.10, 90.20],
+
+      category: "research",
+
+      color: "#d97732",
+
+      title: "Agricultural Yield Modelling",
+
+      description:
+        "Agricultural productivity assessment and data-driven crop yield modelling.",
+
+      link: "#yield-research"
+
+    },
+
+    {
+
+      name: "VITO Remote Sensing, Belgium",
+
+      coordinates: [51.19, 5.11],
+
+      category: "institution",
+
+      color: "#287f78",
+
+      title: "Research Internship",
+
+      description:
+        "Land-cover product evaluation, agricultural monitoring and satellite-based validation.",
+
+      link: "#vito-research"
+
+    },
+
+    {
+
+      name: "Lund University, Sweden",
+
+      coordinates: [55.705, 13.193],
+
+      category: "academic",
+
+      color: "#487ab5",
+
+      title: "Erasmus Mundus Master's Programme",
+
+      description:
+        "Geo-Information Science and Earth Observation for Environmental Modelling and Management."
+
+    },
+
+    {
+
+      name: "UCLouvain, Belgium",
+
+      coordinates: [50.669, 4.615],
+
+      category: "academic",
+
+      color: "#487ab5",
+
+      title: "Erasmus Mundus Master's Programme",
+
+      description:
+        "Academic experience in geospatial science, Earth observation and environmental monitoring."
+
+    }
+
+  ];
+
+
+  /* CREATE MAP MARKERS */
+
+  const markerGroup = L.featureGroup()
+    .addTo(researchMap);
+
+  const markers = [];
+
+  locations.forEach(function (location) {
+
+    const marker = L.circleMarker(
+
+      location.coordinates,
+
       {
-        scrollWheelZoom: false,
-        minZoom: 2,
-        worldCopyJump: true
-      }
-    ).setView([30, 20], 2);
 
+        radius: 8,
 
-    /* Base maps */
+        fillColor: location.color,
 
-    const streetMap = L.tileLayer(
+        color: "#ffffff",
 
-      "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+        weight: 2,
 
-      {
-        maxZoom: 19,
+        opacity: 1,
 
-        attribution:
-          '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-      }
+        fillOpacity: 0.95
 
-    ).addTo(researchMap);
-
-
-    const satelliteMap = L.tileLayer(
-
-      "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
-
-      {
-        maxZoom: 18,
-
-        attribution:
-          "Tiles &copy; Esri and imagery contributors"
       }
 
     );
 
+    let popupContent =
 
-    /* Map layer control */
+      '<div class="map-popup">' +
 
-    L.control.layers(
+      '<strong>' + location.name + '</strong>' +
 
-      {
-        "Street Map": streetMap,
-        "Satellite Imagery": satelliteMap
-      },
+      '<p><b>' + location.title + '</b></p>' +
 
-      {},
+      '<p>' + location.description + '</p>';
 
-      {
-        position: "topright"
-      }
+    if (location.link) {
 
-    ).addTo(researchMap);
+      popupContent +=
 
+        '<a href="' + location.link + '">' +
 
-    /* Research locations */
+        'Explore research</a>';
 
-    const researchLocations = [
+    }
 
-      {
-        coordinates: [12.49, -6.79],
+    popupContent += '</div>';
 
-        title: "Dioïla, Mali",
+    marker.bindPopup(popupContent);
 
-        description:
-          "Satellite-based crop-type mapping and ongoing research using AlphaEarth embeddings.",
+    marker.bindTooltip(location.name, {
 
-        color: "#28756b"
-      },
+      direction: "top",
 
-      {
-        coordinates: [25.75, 89.25],
-
-        title: "Northern Bangladesh",
-
-        description:
-          "Flood susceptibility, drought risk, agricultural vulnerability and environmental research.",
-
-        color: "#28756b"
-      },
-
-      {
-        coordinates: [51.19, 5.12],
-
-        title: "VITO Remote Sensing, Belgium",
-
-        description:
-          "Research internship focusing on land-cover product evaluation and validation.",
-
-        color: "#3978b8"
-      },
-
-      {
-        coordinates: [55.70, 13.19],
-
-        title: "Lund University, Sweden",
-
-        description:
-          "Erasmus Mundus Master's programme in Geo-Information Science and Earth Observation for Environmental Modelling and Management.",
-
-        color: "#d79535"
-      },
-
-      {
-        coordinates: [50.67, 4.62],
-
-        title: "UCLouvain, Belgium",
-
-        description:
-          "Academic experience in Earth observation, environmental modelling and geospatial science.",
-
-        color: "#d79535"
-      }
-
-    ];
-
-
-    /* Add markers */
-
-    const markerGroup = L.featureGroup();
-
-    researchLocations.forEach(function (location) {
-
-      L.circleMarker(
-
-        location.coordinates,
-
-        {
-          radius: 8,
-          color: "#ffffff",
-          weight: 2,
-          fillColor: location.color,
-          fillOpacity: 0.95
-        }
-
-      )
-
-      .bindPopup(
-
-        "<strong>" +
-        location.title +
-        "</strong><br><br>" +
-        location.description
-
-      )
-
-      .bindTooltip(location.title)
-
-      .addTo(markerGroup);
+      offset: [0, -8]
 
     });
 
+    marker.on("mouseover", function () {
 
-    markerGroup.addTo(researchMap);
+      marker.setRadius(11);
+
+    });
+
+    marker.on("mouseout", function () {
+
+      marker.setRadius(8);
+
+    });
+
+    markerGroup.addLayer(marker);
+
+    markers.push({
+
+      marker: marker,
+
+      category: location.category
+
+    });
+
+  });
 
 
-    /* Automatically fit all research locations */
+  /* AUTOMATIC MAP EXTENT */
+
+  if (markerGroup.getLayers().length > 0) {
 
     researchMap.fitBounds(
 
       markerGroup.getBounds(),
 
       {
-        padding: [30, 30],
+
+        padding: [35, 35],
+
         maxZoom: 5
+
       }
 
     );
 
+  }
 
-    /* Map scale */
 
-    L.control.scale(
+  /* MAP CATEGORY FILTERS */
 
-      {
-        imperial: false,
-        metric: true
+  const mapFilterButtons =
+    document.querySelectorAll(".map-filter");
+
+  mapFilterButtons.forEach(function (button) {
+
+    button.addEventListener("click", function () {
+
+      mapFilterButtons.forEach(function (btn) {
+
+        btn.classList.remove("active");
+
+      });
+
+      button.classList.add("active");
+
+      const selectedCategory =
+        button.getAttribute("data-map-filter");
+
+      markerGroup.clearLayers();
+
+      markers.forEach(function (item) {
+
+        if (
+
+          selectedCategory === "all" ||
+
+          item.category === selectedCategory
+
+        ) {
+
+          markerGroup.addLayer(item.marker);
+
+        }
+
+      });
+
+      if (markerGroup.getLayers().length > 0) {
+
+        researchMap.fitBounds(
+
+          markerGroup.getBounds(),
+
+          {
+
+            padding: [40, 40],
+
+            maxZoom: 5
+
+          }
+
+        );
+
       }
-
-    ).addTo(researchMap);
-
-
-    /* Correct map dimensions after loading */
-
-    window.addEventListener("load", function () {
-
-      researchMap.invalidateSize();
 
     });
 
-  }
+  });
 
-})();
+
+  /* SHOW RESEARCH CARD WHEN CLICKED FROM MAP */
+
+  researchMap.on("popupopen", function (event) {
+
+    const popupElement =
+      event.popup.getElement();
+
+    if (!popupElement) return;
+
+    const researchLink =
+      popupElement.querySelector('a[href^="#"]');
+
+    if (!researchLink) return;
+
+    researchLink.addEventListener("click", function (e) {
+
+      e.preventDefault();
+
+      const target = document.querySelector(
+
+        researchLink.getAttribute("href")
+
+      );
+
+      if (!target) return;
+
+      researchCards.forEach(function (card) {
+
+        card.style.display = "";
+
+      });
+
+      filterButtons.forEach(function (button) {
+
+        button.classList.toggle(
+
+          "active",
+
+          button.getAttribute("data-filter") === "all"
+
+        );
+
+      });
+
+      target.scrollIntoView({
+
+        behavior: "smooth",
+
+        block: "start"
+
+      });
+
+    });
+
+  });
+
+
+  /* MAP RESIZE CORRECTION */
+
+  window.addEventListener("resize", function () {
+
+    researchMap.invalidateSize();
+
+  });
+
+  setTimeout(function () {
+
+    researchMap.invalidateSize();
+
+  }, 300);
+
+});
 
 </script>
