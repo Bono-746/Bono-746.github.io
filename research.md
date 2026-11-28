@@ -123,6 +123,7 @@ classes: wide
   color: #263638;
   box-shadow: 0 3px 12px rgba(0,0,0,0.04);
   transition: box-shadow 0.25s ease;
+  scroll-margin-top: 90px;
 }
 
 .research-card:hover {
@@ -300,6 +301,24 @@ classes: wide
 
 
 /* =========================================
+   INTERNSHIP METHODOLOGY FIGURE
+========================================= */
+
+.internship-methodology {
+  padding: 16px;
+  background: #ffffff;
+}
+
+.internship-methodology img {
+  width: 100%;
+  height: auto;
+  max-height: 850px;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+
+/* =========================================
    FULL-SCREEN IMAGE VIEWER
 ========================================= */
 
@@ -395,37 +414,6 @@ classes: wide
   line-height: 1.7;
   border-radius: 5px;
   margin-top: 18px;
-}
-
-
-/* =========================================
-   VITO ANALYSIS WORKFLOW
-========================================= */
-
-.vito-workflow {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin: 20px 0;
-}
-
-.vito-step {
-  flex: 1;
-  min-width: 120px;
-  padding: 18px 10px;
-  text-align: center;
-  background: #edf6f5;
-  border: 1px solid #d5e7e4;
-  border-radius: 7px;
-  font-size: 0.8em;
-  color: #346d65;
-}
-
-.vito-arrow {
-  color: #729f99;
-  font-weight: 600;
 }
 
 
@@ -593,7 +581,6 @@ classes: wide
 .tool-description {
   font-size: 0.75em;
   color: #647779;
-  margin-top: 6px;
 }
 
 
@@ -633,17 +620,16 @@ classes: wide
     height: 360px;
   }
 
-  .vito-workflow {
-    flex-direction: column;
+  .internship-methodology {
+    padding: 8px;
   }
 
-  .vito-step {
-    width: 100%;
-    box-sizing: border-box;
+  .lightbox-navigation {
+    gap: 8px;
   }
 
-  .vito-arrow {
-    transform: rotate(90deg);
+  .lightbox-nav-button {
+    padding: 8px 10px;
   }
 
 }
@@ -686,22 +672,34 @@ Explore research methodologies, scientific figures and spatial outputs.
 <div class="research-filters">
 
 <button type="button" class="research-filter active"
-data-filter="all">All Research</button>
+data-filter="all" aria-pressed="true">
+All Research
+</button>
 
 <button type="button" class="research-filter"
-data-filter="remote-sensing">Remote Sensing</button>
+data-filter="remote-sensing" aria-pressed="false">
+Remote Sensing
+</button>
 
 <button type="button" class="research-filter"
-data-filter="agriculture">Agriculture</button>
+data-filter="agriculture" aria-pressed="false">
+Agriculture
+</button>
 
 <button type="button" class="research-filter"
-data-filter="hydrology">Hydrology</button>
+data-filter="hydrology" aria-pressed="false">
+Hydrology
+</button>
 
 <button type="button" class="research-filter"
-data-filter="disaster">Disaster Risk</button>
+data-filter="disaster" aria-pressed="false">
+Disaster Risk
+</button>
 
 <button type="button" class="research-filter"
-data-filter="machine-learning">Machine Learning</button>
+data-filter="machine-learning" aria-pressed="false">
+Machine Learning
+</button>
 
 </div>
 
@@ -1048,32 +1046,45 @@ time series.
 
 </details>
 
+
+<!-- INTERNSHIP METHODOLOGY FLOWCHART -->
+
 <h4 class="output-heading">
-Research Approach
+Internship Methodology
 </h4>
 
-<div class="vito-workflow">
+<div class="output-gallery">
 
-<div class="vito-step">
-📊<br>
-Statistical Detection
+<figure class="output-figure output-wide internship-methodology">
+
+<a href="/images/internship_methodology.png"
+class="research-image-link">
+
+<img
+src="/images/internship_methodology.png"
+alt="VITO internship research methodology flowchart"
+loading="lazy">
+
+</a>
+
+<figcaption>
+<span class="figure-number">Figure 6.</span>
+Methodological framework of the research internship,
+including statistical assessment, spatial analysis
+and satellite-based validation of agricultural
+harvest-date information.
+</figcaption>
+
+</figure>
+
 </div>
 
-<span class="vito-arrow">→</span>
+<p class="figure-hint">
+Click the methodology flowchart to enlarge it.
+</p>
 
-<div class="vito-step">
-🗺️<br>
-Spatial Analysis
-</div>
 
-<span class="vito-arrow">→</span>
-
-<div class="vito-step">
-🌱<br>
-NDVI Validation
-</div>
-
-</div>
+<!-- INTERNSHIP RESEARCH OUTPUTS -->
 
 <h4 class="output-heading">
 Research Outputs
@@ -1094,7 +1105,7 @@ loading="lazy">
 </a>
 
 <figcaption>
-<span class="figure-number">Figure 6.</span>
+<span class="figure-number">Figure 7.</span>
 Statistical and agronomic assessment of wheat
 harvest-date distributions in Belgium and Sweden.
 </figcaption>
@@ -1114,7 +1125,7 @@ loading="lazy">
 </a>
 
 <figcaption>
-<span class="figure-number">Figure 7.</span>
+<span class="figure-number">Figure 8.</span>
 Spatial distribution of wheat harvest-date outliers.
 </figcaption>
 
@@ -1133,7 +1144,7 @@ loading="lazy">
 </a>
 
 <figcaption>
-<span class="figure-number">Figure 8.</span>
+<span class="figure-number">Figure 9.</span>
 NDVI time-series assessment of wheat
 harvest-date outliers.
 </figcaption>
@@ -1360,7 +1371,7 @@ influences on crop production.
 
 
 <!-- =========================================
-     RESEARCH METHODOLOGY
+     GENERAL RESEARCH APPROACH
 ========================================= -->
 
 <section class="research-section">
@@ -1470,25 +1481,29 @@ to learn more about each location.
 
 <button type="button"
 class="map-filter active"
-data-map-filter="all">
+data-map-filter="all"
+aria-pressed="true">
 All Locations
 </button>
 
 <button type="button"
 class="map-filter"
-data-map-filter="research">
+data-map-filter="research"
+aria-pressed="false">
 Study Areas
 </button>
 
 <button type="button"
 class="map-filter"
-data-map-filter="institution">
+data-map-filter="institution"
+aria-pressed="false">
 Research Institutions
 </button>
 
 <button type="button"
 class="map-filter"
-data-map-filter="academic">
+data-map-filter="academic"
+aria-pressed="false">
 Universities
 </button>
 
@@ -1984,7 +1999,7 @@ function initializeResearchPage() {
   }).setView([30, 30], 2);
 
 
-  /* BASE MAP */
+  /* STREET BASE MAP */
 
   const streetMap = L.tileLayer(
 
@@ -2339,7 +2354,7 @@ function initializeResearchPage() {
   });
 
 
-  /* SHOW RESEARCH CARD WHEN CLICKED FROM MAP */
+  /* NAVIGATE FROM MAP TO RESEARCH CARD */
 
   researchMap.on("popupopen", function (event) {
 
