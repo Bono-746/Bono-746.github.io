@@ -99,21 +99,61 @@ The feature-importance analysis was used to identify the satellite-derived predi
   <em>Feature importance of the highest-performing fused Sentinel-1 and Sentinel-2 classification at the harvesting stage.</em>
 </p>
 
+
 ## Research Internship
 
 ### VITO – Flemish Institute for Technological Research, Belgium
 
-During my research internship in the Remote Sensing Department at VITO, I worked on the evaluation and validation of High Resolution Layer Vegetated Land Cover Characteristics (HRL-VLCC) products.
+**Project:** Assessing Main-Season Crop Phenology in HRL Cropland Products
 
-My work focused particularly on agricultural land-cover information and cropping-pattern products across European regions. I worked with geospatial datasets and satellite observations using Python and QGIS and investigated spatial and temporal inconsistencies in agricultural products.
+**Research period:** 2025–2026
 
-## Previous Research
+During my internship at VITO Remote Sensing, I evaluated the consistency of crop emergence and harvest-date information in European High Resolution Layer (HRL) Cropland products. My work combined statistical analysis, spatial mapping, and satellite-based NDVI validation.
 
-Before beginning my Erasmus Mundus master's programme, my research focused on climate variability, agricultural production, drought, floods, and environmental hazards in Bangladesh.
+### 01 | Statistical Analysis
 
-My previous work included investigating relationships between climatic variables and crop production, spatial and temporal patterns of drought and temperature extremes, flood susceptibility, and environmental risk.
+I evaluated wheat harvest-date distributions using statistical and agronomic thresholds to identify potentially unrealistic observations.
 
-These experiences provided the foundation for my current interest in integrating Earth Observation, geospatial analysis, environmental modelling, and machine learning for agricultural and environmental applications.
+<p align="center">
+  <img src="{{ '/images/statistical_analysis.png' | relative_url }}"
+       alt="Statistical analysis of wheat harvest dates"
+       width="95%">
+</p>
+
+<p align="center">
+  <em>Statistical and agronomic evaluation of wheat harvest-date distributions in Belgium and Sweden (2018).</em>
+</p>
+
+### 02 | Spatial Distribution
+
+Spatial analysis was used to investigate the geographic distribution of detected wheat harvest-date outliers, including their concentration near agricultural field boundaries.
+
+<p align="center">
+  <img src="{{ '/images/spatial_distribution.png' | relative_url }}"
+       alt="Spatial distribution of wheat harvest outliers"
+       width="95%">
+</p>
+
+<p align="center">
+  <em>Spatial distribution of upper and lower wheat harvest-date outliers in Belgium and Sweden (2018).</em>
+</p>
+
+### 03 | NDVI-Based Validation
+
+Satellite-derived NDVI time series were used to assess whether selected harvest-date outliers corresponded to observed vegetation decline.
+
+<p align="center">
+  <img src="{{ '/images/NDVI.png' | relative_url }}"
+       alt="NDVI validation of wheat harvest dates"
+       width="95%">
+</p>
+
+<p align="center">
+  <em>NDVI-based assessment of upper and lower wheat harvest-date outliers in Belgium (2019).</em>
+</p>
+
+**Key finding:** Statistical outliers do not necessarily represent incorrect crop phenology observations. Combining agronomic knowledge, spatial analysis, and NDVI time series provides a more reliable basis for evaluating crop seasonality products.
+
 
 ## Future Research Interests
 
